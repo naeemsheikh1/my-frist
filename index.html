@@ -7,13 +7,13 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
 <!-- KaTeX is loaded lazily (only when a page actually shows math) — keeps every normal page light -->
 <script>var __KATEX_BASE='https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/';</script>
 <link rel="preconnect" href="https://script.google.com" crossorigin>
 <meta name="theme-color" content="#0e4d57">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="apple-touch-icon" href="../icons/teacher-192.png">
+<link rel="apple-touch-icon" href="icons/student-192.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <style id="oe-github-fix">
 :root{--oe-font:"Hind Siliguri","Noto Sans Bengali",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
@@ -53,6 +53,9 @@ a{color:var(--teal2)}
 .hero svg{width:100%;max-width:360px;height:auto}
 .band{padding-top:36px;padding-bottom:64px}
 .card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);padding:24px}
+.welcome-note{margin-bottom:14px;background:linear-gradient(120deg,#fff,#e6f1f3);border-left:5px solid var(--sun)}
+.welcome-note .welcome-icon{font-size:30px;flex:none}
+.welcome-note p{margin:4px 0 0;color:var(--mute)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:18px}
 .lift{margin-top:-46px;position:relative;z-index:2}
 label{display:block;font-weight:600;font-size:14px;margin:0 0 6px}
@@ -344,6 +347,18 @@ body.has-bot .fab{bottom:calc(84px + env(safe-area-inset-bottom))}
 .routine td span{display:inline-block;padding:4px 8px;border-radius:8px;background:var(--tint);font-weight:600;font-size:13px}
 .routine td.rest{color:var(--ok);font-weight:600}.routine th.today{background:var(--sun);color:#fff;border-radius:8px}
 .pomo{text-align:center}.pomo .clock{font-family:Fraunces,serif;font-size:clamp(56px,14vw,96px);font-weight:700;color:var(--teal2);line-height:1.1;margin:14px 0 4px}
+.sw-card{border:2px solid #cdeccb;background:linear-gradient(180deg,#f3fbf2,#ffffff)}
+.btn.big{font-size:17px;padding:13px 26px;border-radius:12px}
+.sw-float{position:fixed;left:50%;transform:translateX(-50%);bottom:76px;z-index:60;background:#17633a;color:#fff;font-weight:700;font-size:14px;padding:9px 16px;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.25);cursor:pointer;display:flex;align-items:center;gap:6px}
+.sw-dot{width:9px;height:9px;border-radius:50%;background:#7ff0a6;box-shadow:0 0 0 0 rgba(127,240,166,.7);animation:swpulse 1.3s infinite}
+.exam-entry{display:flex;align-items:center;gap:14px;width:100%;text-align:left;cursor:pointer;background:linear-gradient(135deg,#0f7f93,#0a505e);color:#fff;border:0;padding:16px 18px;border-radius:16px}
+.exam-entry .ee-ic{font-size:30px;line-height:1}
+.exam-entry .ee-tx{display:flex;flex-direction:column;flex:1;min-width:0}
+.exam-entry .ee-tx b{font-size:18px;color:#fff}
+.exam-entry .ee-tx .small{color:rgba(255,255,255,.88)}
+.exam-entry .ee-go{font-weight:700;background:rgba(255,255,255,.2);padding:8px 14px;border-radius:999px;white-space:nowrap;font-size:14px}
+.exam-entry:active{transform:scale(.99)}
+@keyframes swpulse{0%{box-shadow:0 0 0 0 rgba(127,240,166,.6)}70%{box-shadow:0 0 0 7px rgba(127,240,166,0)}100%{box-shadow:0 0 0 0 rgba(127,240,166,0)}}
 .wotd h2{font-size:30px}
 .gram summary{cursor:pointer;font-size:18px}.gbody{margin-top:10px;line-height:1.9}
 .gram{margin-bottom:12px}
@@ -487,8 +502,8 @@ td.rnow-cell .rcell{outline:3px solid var(--ok)}
 @media(max-width:600px){.gb-list{grid-template-columns:1fr;gap:8px}.gb-group>summary{padding:12px 14px;font-size:15px}.gb-group .gb-list{padding:10px 10px}.gcard{padding:12px 12px}.gb-book>summary{padding:12px 14px;font-size:15px;flex-wrap:wrap}.gb-book>summary .gb-gc{flex-basis:100%;text-align:left;margin-top:2px}.gb-book-in{padding:10px 8px 2px}}
 .gb-t{flex-direction:row!important;gap:10px;align-items:flex-start}.gb-n{flex:none;width:32px;height:32px;border-radius:50%;background:var(--tint);color:var(--teal2);display:flex;align-items:center;justify-content:center;font-weight:700}
 .gb-nav{justify-content:space-between;gap:8px;flex-wrap:wrap}.gb-nav select{width:auto;min-width:130px;flex:1;max-width:220px}
-.gb-body{font-size:var(--gbfs,17px);line-height:1.85;overflow-wrap:anywhere;padding:20px 20px;max-width:680px;margin:12px auto 0}
-.gb-body .gb-x,.gb-body .gb-qt,.gb-body .gb-opt,.gb-body .gb-line{font-family:"Hind Siliguri","Noto Sans Bengali",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:.1px}
+.gb-body{font-size:var(--gbfs,18px);line-height:1.95;overflow-wrap:anywhere;padding:20px 18px;max-width:680px;margin:12px auto 0;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+.gb-body .gb-x,.gb-body .gb-qt,.gb-body .gb-opt,.gb-body .gb-line,.gb-body .gb-bn,.gb-body .gb-wl,.gb-body .gk-h{font-family:Georgia,"Noto Serif Bengali","Hind Siliguri","Times New Roman",serif;letter-spacing:.1px;word-spacing:.4px}
 .gb-fs{display:inline-flex;align-items:center;gap:4px}
 .gb-fs button{width:34px;height:34px;border-radius:9px;border:1.5px solid var(--line);background:var(--paper);font-weight:700;cursor:pointer;font-size:15px}
 .gb-opts{margin:8px 0 2px}
@@ -500,28 +515,34 @@ td.rnow-cell .rcell{outline:3px solid var(--ok)}
 .gb-opt.right .gb-ol{color:var(--ok)}
 .gb-line{margin:3px 0}
 .gb-pno{display:inline-block;margin-bottom:14px;background:linear-gradient(135deg,#0f7f93,#0a505e);color:#fff;font-weight:700;padding:5px 14px;border-radius:999px;font-size:13px;box-shadow:0 2px 6px rgba(15,110,128,.28)}
-.gb-body{background:linear-gradient(180deg,#f3fbfd,#eef7fb)}
-/* rule / explanation text — calm dark ink, comfortable to read */
-.gb-x{padding:8px 13px;margin:5px 0;border-radius:10px;color:#1f3038}
-.gb-x:nth-of-type(even){background:rgba(15,127,147,.07)} /* visible alternating row tint (CSS only, no load) */
-/* English example / headword — clear blue-teal accent card so students spot it at a glance */
-.gb-x.en,.gb-x:has(.gb-bn){font-weight:700;color:#07506a;background:linear-gradient(90deg,#d4eef5,#eaf8fb);border-left:5px solid #0f7f93;border-radius:0 11px 11px 0;padding:9px 13px;margin:10px 0 3px;box-shadow:0 1px 3px rgba(15,110,128,.1)}
-.gk-h{font-weight:800}
-/* Bangla meaning — clear, friendly green tone */
-.gb-bn{font-weight:600;color:#1f6b45;background:linear-gradient(90deg,#def2e4,#eef9f1);border-left:5px solid #44a86b;padding:6px 13px;margin:4px 0 2px;border-radius:0 9px 9px 0;font-size:.95em}
-.gb-bn.wait{color:var(--mute);background:none;border-left-color:var(--line)}
+.gb-vtag{display:inline-block;margin:0 0 12px 8px;background:#e7f6ea;color:#17633a;border:1px solid #bfe4c8;font-weight:700;padding:4px 11px;border-radius:999px;font-size:12px;vertical-align:middle}
+/* soft warm "paper" background — low glare, easy on the eyes (like a real book page) */
+.gb-body{background:#faf6ee;color:#34393d;line-height:2}
+/* RULE / definition — calm paper text, soft left accent (not a loud box) */
+.gb-x{padding:7px 14px;margin:6px 0;border-radius:8px;color:#363c40;background:#fffdf8;border-left:3px solid #ddd0b4}
+.gb-x:nth-of-type(even){background:#fbf8f0}
+/* NOTE / "মনে রাখুন" — soft yellow highlight so tips stand out gently */
+.gb-x.note{background:#fdf6cf;border-left:4px solid #dcb43c;color:#5a4a12;font-weight:600}
+.gb-x.note::before{content:"💡 "}
+/* EXAMPLE (English line) — soft, muted BLUE so it reads as an example, not harsh */
+.gb-x.en,.gb-x:has(.gb-bn){font-weight:600;color:#2a5590;background:#eef3fb;border-left:4px solid #6f97d4;border-radius:0 10px 10px 0;padding:8px 14px;margin:10px 0 3px}
+.gk-h{font-weight:700}
+/* MEANING (Bangla) — soft, muted GREEN, calm and distinct */
+.gb-bn{font-weight:500;color:#3a6f4c;background:#eef6ef;border-left:4px solid #88bd99;padding:6px 14px;margin:5px 0 2px;border-radius:0 9px 9px 0;font-size:.96em}
+.gb-bn.wait{color:var(--mute);background:none;border:0;border-left:3px solid var(--line)}
 .nobn .gb-bn{display:none}
-/* MCQ block — amber/brown so questions stand out from rules */
-.gb-q{margin:18px 0;padding:15px 17px;border:1px solid #efd49c;border-radius:13px;background:linear-gradient(180deg,#fff7e4,#fff1d6);border-left:5px solid #e6a417;box-shadow:0 1px 4px rgba(210,150,20,.12)}
-.gb-qt{font-weight:800;font-size:16.5px;line-height:1.6;margin-bottom:6px;color:#8a4b00}
-.gb-ans{margin-top:8px;color:var(--ok);font-size:15px;font-weight:700;background:var(--okbg);padding:6px 10px;border-radius:8px;display:inline-block}
+/* MCQ / practice — soft lavender so questions sit apart calmly */
+.gb-q{margin:18px 0;padding:14px 17px;border-radius:12px;background:#f4f1fa;border-left:4px solid #9f85cf}
+.gb-qt{font-weight:700;font-size:16.5px;line-height:1.65;margin-bottom:6px;color:#4e3a86}
+.gb-ans{margin-top:8px;color:#2e7d50;font-size:15px;font-weight:700;background:#eaf6ee;padding:6px 10px;border-radius:8px;display:inline-block}
 .gb-body .say{padding:0 4px;font-size:14px}
-/* word / meaning lists — colourful card with clearly visible striped rows */
-.gb-wl{margin:10px 0;padding:6px 14px;background:linear-gradient(180deg,#eaf6fb,#f6fcfe);border:1px solid #bfe0ea;border-left:5px solid #0f7f93;border-radius:0 12px 12px 0;box-shadow:0 1px 4px rgba(15,110,128,.1)}
-.gb-wl .gb-wi{padding:7px 8px;border-radius:7px;border-bottom:1px solid #d6ecf2;color:#1f3038;font-weight:600}
-.gb-wl .gb-wi:nth-child(even){background:rgba(15,127,147,.08)}
+/* WORD / vocabulary lists — soft amber card, gentle stripes */
+.gb-wl{margin:10px 0;padding:4px 14px;background:#fdf6e4;border-left:4px solid #dcb158;border-radius:0 11px 11px 0}
+.gb-wl .gb-wi{padding:7px 6px;border-bottom:1px solid #efe1c2;color:#5c4b20}
+.gb-wl .gb-wi:nth-child(even){background:#fbeecb}
 .gb-wl .gb-wi:last-child{border-bottom:0}
-.gk-h{font-weight:800;font-size:18.5px;color:#07506a;margin-top:12px;padding:6px 12px;border-radius:9px;background:linear-gradient(90deg,#d4eef5,#eef9fc);border-left:5px solid #0f7f93;border-bottom:0}
+/* HEADING — calm maroon section bar, like a printed textbook head */
+.gk-h{font-weight:700;font-size:19px;color:#974054;margin-top:16px;padding:7px 14px;border-radius:9px;background:#faeef0;border-left:4px solid #c06b7e;border-bottom:0}
 .gk-q{font-weight:800;color:#8a4b00}.gk-o{padding-left:14px}.gk-a{color:var(--ok);font-weight:700}
 </style>
 </head>
@@ -551,7 +572,7 @@ if("serviceWorker" in navigator){window.addEventListener("load",function(){navig
 </script>
 <script>
 {
-const PAGE_RAW = 'teacher';
+const PAGE_RAW = 'student';
 const LETTERS = ['A','B','C','D','E','F'];
 const app = document.getElementById('app');
 const heroBox = document.getElementById('heroBox');
@@ -629,7 +650,12 @@ const API_URL = !LIVE && typeof window.OE_API === 'string' && /^https:\/\/script
 const REMOTE = !!API_URL;
 if (!LIVE && !REMOTE) { const dm = document.createElement('div'); dm.setAttribute('role', 'alert'); dm.style.cssText = 'background:#e0482d;color:#fff;padding:10px 16px;text-align:center;font-weight:600;font-size:15px'; dm.textContent = 'ডেমো মোড: এই পেজটি আসল ওয়েবসাইট না। এখানে বানানো পরীক্ষা শুধু এই ব্রাউজারেই থাকে, স্টুডেন্টরা দেখতে পাবে না। Google Apps Script থেকে Deploy করে পাওয়া /exec লিংকটি ব্যবহার করুন। (Demo mode: exams made here stay only in this browser.)'; document.body.prepend(dm); }
 const NET_ERR = /network|timed? ?out|internet|failed to fetch|unavailable|503|502|service error|try again later|NetworkError/i;
+let BLOCKED = false;
+function triggerBlock() { if (BLOCKED) return; BLOCKED = true; const me = getMe(); me.status = 'blocked'; setMe(me); try { stopTimer(); } catch (e) {} try { if (typeof cleanupExam === 'function') { cleanupExam(); cleanupExam = null; } } catch (e) {} if (typeof mode !== 'undefined' && mode === 'student' && typeof blockPage === 'function') blockPage(); }
 function api(fn, ...args) {
+return _api(fn, ...args).catch(e => { if (e && /blocked by your teacher|block করে রেখেছেন|blocked this roll|teacher has blocked/i.test(e.message || '')) triggerBlock(); throw e; });
+}
+function _api(fn, ...args) {
 if (LIVE || REMOTE) {
 const once = REMOTE ? () => fetch(API_URL, { method: 'POST', body: JSON.stringify({ fn, args }), redirect: 'follow' })
 .then(r => { if (!r.ok) throw new Error('Network error ' + r.status); return r.json(); })
@@ -694,7 +720,7 @@ gbClearPart: (pw, id, i) => { const d = auth(pw); const b = d.books.find(x => x.
 gbPartAI: (pw, id, i, per) => { const d = auth(pw); if (!d.aiKey) throw new Error('আগে "🤖 AI" ট্যাবে Gemini key দিন।'); const b = d.books.find(x => x.id === id); d.qb = d.qb || []; let n = 0; const chs = []; [1, 2].forEach(k => { const ch = i * 2 + k, name = 'ডেমো অধ্যায় ' + ch, sj = b.subj && b.subj !== 'mixed' ? b.subj : (k === 1 ? 'physics' : 'chemistry'); chs.push(ch + '. ' + name); for (let j = 0; j < Math.min(per || 8, 4); j++) { d.qb.push({ id: Math.random().toString(36).slice(2, 10), section: b.section, subj: sj, ch: String(ch), board: '', year: '', q: name + ' এর প্রশ্ন ' + (j + 1) + '?', opts: ['ক', 'খ', 'গ', 'ঘ'], correct: j % 4, exp: 'ডেমো ব্যাখ্যা', src: 'book:' + i, book: id, chname: name }); n++; } }); b.done[i] = (b.done[i] || 0) + n; save(d); return { added: n, chapters: chs }; },
 qbCounts: () => { const d = load(), c = {}; (d.qb || []).forEach(q => { const k = q.section + '|' + q.subj; c[k] = (c[k] || 0) + 1; }); (d.pdfs || []).forEach(p => { if ((p.qs || []).length) { const k = p.section + '|' + p.subj; c[k] = (c[k] || 0) + p.qs.length; } }); return c; },
 qbList: (sec, sub) => { const d = load(); if (d.flags && d.flags.qbOn === false) throw new Error('প্রশ্ন ব্যাংক এখন বন্ধ আছে।'); const own = (d.qb || []).filter(q => (!sec || q.section === sec) && (!sub || q.subj === sub)).map(q => q.book ? Object.assign({}, q, { src: 'book', from: ((d.books || []).find(b => b.id === q.book) || {}).title + ' · ' + q.chname }) : q), seen = new Set(own.map(q => q.q.trim())); return own.concat([].concat(...(d.pdfs || []).filter(p => (!sec || p.section === sec) && (!sub || p.subj === sub)).map(p => (p.qs || []).map((q, i) => ({ id: 'p:' + p.id + ':' + i, section: p.section, subj: p.subj, ch: (examChap(p) || {}).n != null ? String(examChap(p).n) : '', board: '', year: '', q: q.q, opts: q.opts, correct: q.correct, exp: q.exp || '', src: 'pdf', from: p.title })))).filter(q => !seen.has(q.q.trim()))); },
-qbAdd: (pw, m, qs) => { const d = auth(pw); d.qb = d.qb || []; const ok = (qs || []).filter(q => q.q && (q.opts || []).length >= 2); if (!ok.length) throw new Error('কোনো সঠিক MCQ পাওয়া যায়নি।'); ok.forEach(q => d.qb.push({ id: Math.random().toString(36).slice(2, 10), section: m.section || '', subj: m.subj || '', ch: /^\d{1,2}$/.test(String(m.chapter || '')) ? String(m.chapter) : '', board: m.board || '', year: m.year || '', q: q.q, opts: q.opts, correct: Number(q.correct) || 0, exp: q.exp || '', src: m.src || 'teacher' })); save(d); return ok.length; },
+qbAdd: (pw, m, qs) => { const d = auth(pw); d.qb = d.qb || []; const ok = (qs || []).filter(q => q.q && (q.opts || []).length >= 2); if (!ok.length) throw new Error('কোনো সঠিক MCQ পাওয়া যায়নি।'); const mc = /^\d{1,2}$/.test(String(m.chapter || '')) ? String(m.chapter) : ''; const norm = s => String(s || '').replace(/[০-৯]/g, x => '০১২৩৪৫৬৭৮৯'.indexOf(x)).toLowerCase().replace(/[^a-z0-9ঀ-৿]+/g, '').slice(0, 160); const seen = {}; d.qb.forEach(r => seen[norm(r.q)] = 1); let added = 0; ok.forEach(q => { const fp = norm(q.q); if (!fp || seen[fp]) return; seen[fp] = 1; let qc = /^\d{1,2}$/.test(String(q.ch || '')) ? String(q.ch) : ''; if (!qc) { const mm = norm(q.q) && String(q.q).replace(/[০-৯]/g, x => '০১২৩৪৫৬৭৮৯'.indexOf(x)).match(/(?:chapter|chap|ch|unit|lesson|অধ্যায়|অধ্যায়|অঃ|পাঠ|ইউনিট)\s*[-:.#]?\s*(\d{1,2})/i); qc = mm ? String(Number(mm[1])) : ''; } d.qb.push({ id: Math.random().toString(36).slice(2, 10), section: m.section || '', subj: m.subj || '', ch: qc || mc, chname: q.chname || '', board: m.board || '', year: m.year || '', q: q.q, opts: q.opts, correct: Number(q.correct) || 0, exp: q.exp || '', src: m.src || 'teacher' }); added++; }); save(d); return { added, skipped: ok.length - added }; },
 qbDelete: (pw, ids) => { const d = auth(pw); const n = (d.qb || []).length; d.qb = (d.qb || []).filter(q => !ids.includes(q.id)); save(d); return n - d.qb.length; },
 qbFromPdf: (pw, id, m) => { const p = (load().pdfs || []).find(x => x.id === id); if (!p || !(p.qs || []).length) throw new Error('এই PDF এ এখনো প্রশ্ন নেই।'); return DEMO.qbAdd(pw, Object.assign({ section: p.section, subj: p.subj, src: 'pdf' }, m, { chapter: m.chapter || ((examChap(p) || {}).n != null ? String(examChap(p).n) : '') }), p.qs); },
 qbAI: (pw, m) => DEMO.qbAdd(pw, Object.assign({}, m, { src: 'ai' }), DEMO.aiMakeQuestions(pw, { topic: m.topic || (m.subjLabel + ' ' + (m.chapter ? 'অধ্যায় ' + m.chapter : '')), n: m.n })),
@@ -728,7 +754,7 @@ setNote: (pw, id, t) => { const d = auth(pw); const r = d.results.find(x => x.id
 genPdfForStudent: (id, roll, token, more, focus) => { const d = load(); if (!d.aiKey) throw new Error('AI এখন চালু নেই। শিক্ষককে বলো।'); const p0 = d.pdfs.find(x => x.id === id); const keep = (!!more || !!focus) && p0.qs && p0.qs.length > 0; const r = DEMO.genPdfQuestions(d.pw, id, 10, keep); const fresh = focus ? r.questions.slice(-r.added).map(q => Object.assign({}, q, { q: q.q + ' [' + focus + ']' })) : null; return { added: r.added, total: r.total, fresh }; },
 setPdfQuestions: (pw, id, qs) => { const d = auth(pw); d.pdfs.find(x => x.id === id).qs = qs; save(d); return qs.length; },
 getSite: () => { const d = load(); return Object.assign({}, d.site, { flags: d.flags || {}, aiOn: d.aiOn !== false && !!d.aiKey, requireProfile: !!d.requireProfile }); },
-checkStudent: (roll, token) => { const d = load(); roll = String(roll || '').trim(); if ((d.blocked || []).includes(roll.toLowerCase())) throw new Error('Your teacher has blocked this roll. Please contact your teacher.');
+checkStudent: (roll, token) => { const d = load(); roll = String(roll || '').trim(); if ((d.blocked || []).includes(roll.toLowerCase())) return { ok: true, blocked: true, status: 'blocked', name: '' };
 const s = (d.students || []).find(x => x.roll.toLowerCase() === roll.toLowerCase()); const ok = s && token === 'tk_' + s.roll + s.pin;
 if (!ok && d.requireProfile) throw new Error('Only registered students can take exams. Make your profile (roll + PIN) first, or log in to it.'); return { ok: true, name: ok ? s.name : '', status: ok && (d.flags || {}).approval ? (s.status || 'ok') : 'ok' }; },
 setBlocked: (pw, roll, on) => { const d = auth(pw); roll = String(roll).trim().toLowerCase(); d.blocked = (d.blocked || []).filter(r => r !== roll); if (on) d.blocked.push(roll); save(d); return d.blocked; },
@@ -1049,8 +1075,26 @@ const p = document.getElementById('gtP'); if (p) p.onclick = () => studentProfil
 function navGo(k) {
 if (cleanupExam) { toast('আগে পরীক্ষা জমা দাও'); return; }
 closeModal();
+if (BLOCKED && k !== 'teacher') { blockPage(); return; }
 if (!gateOK() && !['profile', 'guardian', 'teacher'].includes(k)) { gatePage(k); return; }
 ({ home: studentHome, pdf: pdfLibrary, ai: aiChat, teacher: teacherPage, profile: studentProfile, course: coursePage, english: englishPage, study: studyPage, memo: memoPage, guardian: guardianPage, chat: openChat, practice: practicePage, contact: contactTeacher, qbank: qbankPage })[k]();
+}
+/* ---------- student fully blocked: the teacher has blocked this roll, so the whole app is locked (not only exams) ---------- */
+function blockPage() {
+BLOCKED = true; stopTimer(); try { if (typeof cleanupExam === 'function') { cleanupExam(); cleanupExam = null; } } catch (e) {}
+const me = getMe(); showNav(false); paintNav('home');
+hero('🔒 Access বন্ধ', 'শিক্ষক তোমার রোল block করে রেখেছেন।', false);
+app.innerHTML = '<div class="lift paper"><div class="card gate"><div class="gate-ic">🔒</div><h2>তোমার Access বন্ধ করা হয়েছে</h2>' +
+'<p>শিক্ষক <b>Roll ' + esc(me.roll || '') + '</b> কে block করেছেন। এখন পরীক্ষা, বই পড়া, Question Bank, AI, PDF — <b>কোনো কিছুই</b> ব্যবহার করা যাবে না।</p>' +
+'<p class="small mute">ভুল হলে শিক্ষকের সাথে যোগাযোগ করো। শিক্ষক Unblock করলেই আবার সব খুলে যাবে।</p>' +
+'<div class="row" style="gap:8px;justify-content:center;margin-top:10px"><button class="btn warm" id="blkR">🔄 আবার চেক করো</button>' + (SITE.phone ? '<a class="btn ghost" href="tel:' + esc(SITE.phone) + '">📞 শিক্ষককে ফোন</a>' : '') + '</div>' +
+'</div></div>';
+const r = document.getElementById('blkR'); if (r) r.onclick = async () => {
+r.disabled = true; r.textContent = '⏳ চেক করছি…';
+try { const me2 = getMe(); const c = await _api('checkStudent', me2.roll, me2.token || '');
+if (c && !c.blocked && c.status !== 'blocked') { BLOCKED = false; me2.status = c.status || 'ok'; setMe(me2); showNav(mode === 'student'); toast('✅ শিক্ষক Unblock করেছেন!'); confetti(); navGo('home'); return; } }
+catch (e) {}
+r.disabled = false; r.textContent = '🔄 আবার চেক করো'; toast('এখনো block করা আছে'); };
 }
 const F = () => Object.assign({ qbOn: true, pdfOn: true, autoExp: true, stuGen: true, aiChat: true, profiles: true, courseOn: true, engOn: true, studyOn: true, guardOn: true, homeChat: true, matesOn: true, autoGuard: false, approval: false, sections: ['ssc', 'hsc', 'admission', 'bcs'] }, SITE.flags || {});
 const secOn = k => k === 'other' || F().sections.includes(k);
@@ -1108,7 +1152,7 @@ const BN_DIG = { '০': 0, '১': 1, '২': 2, '৩': 3, '৪': 4, '৫': 5, '�
 const toEnNum = s => String(s || '').replace(/[০-৯]/g, d => BN_DIG[d]);
 function chapOf(text) {
 const t = toEnNum(text).trim();
-const m = t.match(/(?:chapter|chap|ch|unit|lesson|অধ্যায়|অধ্যায়|অঃ|পাঠ)\s*[-:.#]?\s*(\d+)/i);
+const m = t.match(/(?:chapter|chap|ch|unit|lesson|topic|অধ্যায়|অধ্যায়|অঃ|পাঠ|ইউনিট)\s*(?:নং\s*)?[-:.#]?\s*(\d{1,2})/i);
 if (m) return { n: +m[1], label: 'অধ্যায় ' + String(+m[1]).replace(/\d/g, d => '০১২৩৪৫৬৭৮৯'[d]) };
 return null;
 }
@@ -1286,8 +1330,11 @@ const chapExams = async () => {
 const box = document.getElementById('rchx'); if (!box) return;
 if (sel === 'all' || sub === 'all') { box.innerHTML = sel === 'all' ? '' : '<p class="small mute" style="margin:0 0 12px">👆 একটা বিষয় বাছাই করো, তার অধ্যায়ভিত্তিক পরীক্ষা এখানে আসবে।</p>'; return; }
 const key = sel + '|' + sub;
-if (key !== cxKey) { cxKey = key; cxList = null; box.innerHTML = '<div class="card"><div class="skel"></div></div>';
-try { cxList = await api('qbList', sel, sub); } catch (e) { cxList = []; }
+if (key !== cxKey) { cxKey = key; cxList = null;
+let c = null; try { c = store.get('qbq_' + sel + '_' + sub, null); } catch (e) {}
+if (c && c.qs) { cxList = c.qs; } // ফোনে সেভ করা প্রশ্ন — সার্ভারে যাওয়া লাগবে না
+else { box.innerHTML = '<div class="card"><div class="skel"></div></div>';
+try { const l = await api('qbList', sel, sub); if (cxKey !== key) return; cxList = l; try { store.set('qbq_' + sel + '_' + sub, { n: 0, qs: l }); } catch (e) {} } catch (e) { cxList = []; } }
 if (cxKey !== key) return; }
 const L = (cxList || []).filter(x => x.src !== 'book');
 if (!L.length) { box.innerHTML = ''; return; }
@@ -1447,17 +1494,40 @@ exams = exams.filter(x => secOn(secKey(x.section)));
 LAST_EXAMS = exams;
 } catch (e) { app.innerHTML = '<div class="lift notice err">' + esc(e.message) + '</div>'; return; }
 const me = getMe();
+const welcome = '<div class="card welcome-note" role="status"><div class="row"><span class="welcome-icon" aria-hidden="true">🌱</span><div><h3>' + (me.name ? 'স্বাগতম, ' + esc(me.name) + '!' : 'স্বাগতম, শিক্ষার্থী!') + '</h3><p>আজ নতুন কিছু শেখো, নিজের গতিতে অনুশীলন করো—প্রতিটি ছোট চেষ্টাই তোমাকে লক্ষ্যের কাছে নিয়ে যায়।</p></div></div></div>';
 const meCard = me.name && me.roll
-? '<div class="card me">' + avHtml(me.avatar, me.name) + '<div class="who"><span class="small mute">স্বাগতম 👋</span><b>' + esc(me.name) + '</b><span class="small mute">Roll ' + esc(me.roll) + (me.cls ? ' · ' + esc(me.cls) : '') + (me.profile ? ' · ✓ Profile' : '') + '</span></div><div class="row"><button class="btn sm ghost" id="myProf">আমার প্রোফাইল</button><button class="btn sm ghost" id="chMe">অন্য রোল</button></div></div>'
+? '<div class="card me">' + avHtml(me.avatar, me.name) + '<div class="who"><span class="small mute">তোমার প্রোফাইল</span><b>' + esc(me.name) + '</b><span class="small mute">Roll ' + esc(me.roll) + (me.cls ? ' · ' + esc(me.cls) : '') + (me.profile ? ' · ✓ Profile' : '') + '</span></div><div class="row"><button class="btn sm ghost" id="myProf">আমার প্রোফাইল</button><button class="btn sm ghost" id="chMe">অন্য রোল</button></div></div>'
 : '<form class="card" id="meF"><h3 style="margin-bottom:4px">তোমার নাম আর রোল লেখো</h3><p class="small mute" style="margin:0 0 14px">একবার লিখলেই হবে, এই ফোন/কম্পিউটারে মনে থাকবে। পরের পরীক্ষায় আর লিখতে হবে না।</p><div class="f2"><div><label for="sName">Your name</label><input type="text" id="sName" autocomplete="name" placeholder="তোমার নাম"></div>' +
 '<div><label for="sRoll">Roll / ID</label><input type="text" id="sRoll" placeholder="e.g. 101"></div></div><div class="row" style="margin-top:14px"><button class="btn">Save ✓</button><button type="button" class="btn ghost" id="myProf">প্রোফাইল / লগইন (optional)</button></div></form>';
 const notices = (SITE.notices || []).length ? '<div class="card notices"><h3>📢 নোটিশ বোর্ড</h3>' + SITE.notices.map(n => '<div class="nitem"><span class="small mute">' + esc(fmtTime(n.time)) + '</span><div>' + esc(n.text) + '</div></div>').join('') + '</div>' : '';
 // চলমান পরীক্ষা sits high on the page (right after the welcome card) so students see exams first
-const examsBlock = '<div class="sec" id="examsSec"><h2>📝 চলমান পরীক্ষা</h2><span class="tag">' + exams.length + '</span></div><div class="sects" id="sects"></div><div class="subs" id="subs"></div><div class="subs chips-ch" id="chs"></div><div id="examBox"></div>';
-app.innerHTML = '<div class="lift home7">' + (me.name && me.roll ? todayCardHtml(me, exams.length) : '') + meCard + examsBlock + toolsHtml() + notices +
+const examsBlock = '<button class="card exam-entry" id="examsEntry"><span class="ee-ic">📝</span><span class="ee-tx"><b>চলমান পরীক্ষা</b><span class="small mute">' + exams.length + ' টি পরীক্ষা চালু আছে · দেখতে চাপো</span></span><span class="ee-go">পরীক্ষা দাও →</span></button>';
+app.innerHTML = '<div class="lift home7">' + welcome + (me.name && me.roll ? todayCardHtml(me, exams.length) : '') + meCard + examsBlock + toolsHtml() + notices +
 '<div class="sec" id="resSec"><h2>📊 আমার রেজাল্ট</h2></div><div class="card">' + (me.roll ? '<div id="lookOut"><p class="mute small">Loading…</p></div>'
 : '<p class="small mute" style="margin:0 0 12px">লিখিত উত্তর শিক্ষক পরে দেখবেন। Write your roll to see your marks.</p><form class="linkbox" id="lookF"><input type="text" id="lookRoll" placeholder="Your roll / ID" aria-label="Your roll"><button class="btn ghost">Show my marks</button></form><div id="lookOut"></div>') + '</div>' +
 teacherAbout() + '</div>';
+wireTools(app);
+{ const ee = document.getElementById('examsEntry'); if (ee) ee.onclick = examsPage; }
+if (me.name && me.roll) fillStudyCheckin(me);
+app.querySelectorAll('[data-today]').forEach(b => b.onclick = () => { const g = b.dataset.today; if (g === 'exams') examsPage(); else navGo(g); });
+if (SITE.aiOn && F().aiChat && !ss.get('warm')) { ss.set('warm', 1); setTimeout(() => api('ping').catch(() => {}), 1500); }
+const out = document.getElementById('lookOut');
+const look = async roll => { out.innerHTML = '<p class="mute small">Looking…</p>'; try { out.innerHTML = await myResultsHtml(roll); wireReview(out, roll); } catch (e) { out.innerHTML = '<p class="notice err" style="margin-top:12px">' + esc(e.message) + '</p>'; } };
+if (me.roll) look(me.roll);
+else document.getElementById('lookF').onsubmit = ev => { ev.preventDefault(); look(document.getElementById('lookRoll').value); };
+const mp = document.getElementById('myProf'); if (mp) mp.onclick = studentProfile;
+const ch = document.getElementById('chMe'); if (ch) ch.onclick = () => { setMe({ name: '', roll: '' }); studentHome(); };
+const mf = document.getElementById('meF');
+if (mf) mf.onsubmit = ev => {
+ev.preventDefault();
+const name = document.getElementById('sName').value.trim(), roll = document.getElementById('sRoll').value.trim();
+if (!name || !roll) { toast('নাম আর রোল দুটোই লেখো'); (name ? document.getElementById('sRoll') : document.getElementById('sName')).focus(); return; }
+setMe({ name, roll }); toast('Saved ✓'); studentHome();
+};
+}
+
+/* ---------- 📝 exams open on their own page (not cluttering home) ---------- */
+function mountExams(exams, me) {
 const examCard = examCardHtml;
 let sel = store.get('sect', null) || classSection(me.cls) || 'all';
 const counts = {}; exams.forEach(x => { const k = secKey(x.section); counts[k] = (counts[k] || 0) + 1; });
@@ -1482,27 +1552,32 @@ const list = chf === 'all' ? list0 : list0.filter(x => { const c = examChap(x); 
 document.getElementById('examBox').innerHTML = list.length ? (sub === 'all' ? (sel === 'all' ? groupBySection(list, examCard) : groupBySubject(list, examCard)) : groupByChapter(list, examChap, examCard))
 : '<div class="card empty">' + (exams.length ? 'এই সেকশন/বিষয়ে এখন কোনো পরীক্ষা চালু নেই।' : 'এখন কোনো পরীক্ষা চালু নেই। No exam is open right now. Please check back later.') + '</div>';
 };
-drawExams(); wireTools(app);
-if (me.name && me.roll) fillStudyCheckin(me);
-app.querySelectorAll('[data-today]').forEach(b => b.onclick = () => { const g = b.dataset.today; if (g === 'exams') document.getElementById('examsSec').scrollIntoView({ behavior: 'smooth', block: 'start' }); else navGo(g); });
-if (SITE.aiOn && F().aiChat && !ss.get('warm')) { ss.set('warm', 1); setTimeout(() => api('ping').catch(() => {}), 1500); }
+drawExams();
 document.getElementById('sects').onclick = e => { const b = e.target.closest('[data-sec]'); if (!b) return; if (b.dataset.sec === 'all') { sel = 'all'; store.set('sect', sel); sub = 'all'; store.set('subj', sub); drawExams(); } else { store.set('sect', b.dataset.sec); examSectionPage(b.dataset.sec); } };
 document.getElementById('subs').onclick = e => { const b = e.target.closest('[data-sub]'); if (b) { sub = b.dataset.sub; chf = 'all'; store.set('subj', sub); drawExams(); } };
 document.getElementById('chs').onclick = e => { const b = e.target.closest('[data-ch]'); if (b) { chf = b.dataset.ch; drawExams(); } };
-const out = document.getElementById('lookOut');
-const look = async roll => { out.innerHTML = '<p class="mute small">Looking…</p>'; try { out.innerHTML = await myResultsHtml(roll); wireReview(out, roll); } catch (e) { out.innerHTML = '<p class="notice err" style="margin-top:12px">' + esc(e.message) + '</p>'; } };
-if (me.roll) look(me.roll);
-else document.getElementById('lookF').onsubmit = ev => { ev.preventDefault(); look(document.getElementById('lookRoll').value); };
-const mp = document.getElementById('myProf'); if (mp) mp.onclick = studentProfile;
-const ch = document.getElementById('chMe'); if (ch) ch.onclick = () => { setMe({ name: '', roll: '' }); studentHome(); };
-const mf = document.getElementById('meF');
-if (mf) mf.onsubmit = ev => {
-ev.preventDefault();
-const name = document.getElementById('sName').value.trim(), roll = document.getElementById('sRoll').value.trim();
-if (!name || !roll) { toast('নাম আর রোল দুটোই লেখো'); (name ? document.getElementById('sRoll') : document.getElementById('sName')).focus(); return; }
-setMe({ name, roll }); toast('Saved ✓'); studentHome();
-};
 document.getElementById('examBox').onclick = e => { const b = e.target.closest('[data-start]'); if (b) startExam(exams.find(x => x.id === b.dataset.start)); };
+}
+async function examsPage() {
+stopTimer(); await siteReady; paintNav('home');
+if (!gateOK()) return gatePage('home');
+hero('📝 চলমান পরীক্ষা', 'তোমার জন্য খোলা সব MCQ ও লিখিত পরীক্ষা। নিচ থেকে বেছে নিয়ে শুরু করো।', false);
+app.innerHTML = '<div class="lift"><div class="card"><div class="empty">Loading exams…</div></div></div>';
+let exams;
+try {
+const fresh = BOOT_EXAMS && Date.now() - BOOT_AT < 60000;
+const cachedEx = !fresh ? store.get('exams', null) : null;
+if (fresh) { exams = BOOT_EXAMS; BOOT_EXAMS = null; }
+else if (cachedEx) { exams = cachedEx; }
+else { exams = await api('listOpenExams'); store.set('exams', exams); }
+exams = exams.filter(x => secOn(secKey(x.section)));
+LAST_EXAMS = exams;
+} catch (e) { app.innerHTML = '<div class="lift notice err">' + esc(e.message) + '</div>'; return; }
+const me = getMe();
+app.innerHTML = '<div class="lift"><div class="row" style="margin-bottom:12px"><button class="btn ghost sm" id="exBack">← হোম</button></div>' +
+'<div class="sec" id="examsSec"><h2>📝 চলমান পরীক্ষা</h2><span class="tag">' + exams.length + '</span></div><div class="sects" id="sects"></div><div class="subs" id="subs"></div><div class="subs chips-ch" id="chs"></div><div id="examBox"></div></div>';
+document.getElementById('exBack').onclick = studentHome;
+mountExams(exams, me);
 }
 
 /* student's own profile: optional, saved on this device and (with a PIN) in the teacher's sheet */
@@ -1899,6 +1974,80 @@ if (q && opts.length >= 2) { if (ans < 0 || ans >= opts.length) { noAns.push(out
 return { qs: out, noAns };
 }
 
+/* ---------- 🗂 Question Bank bulk helpers: auto chapter-wise split + unlimited (chunked) + Word/.docx ---------- */
+// Read a chapter heading and keep its optional display name.
+function qbHeadingInfo(line) {
+const t = String(line || '').trim().replace(/[০-৯]/g, d => '০১২৩৪৫৬৭৮৯'.indexOf(d));
+if (!t || t.length > 60 || /[?？]/.test(t)) return '';
+if (/^\s*[\(\[]?\s*([A-Fa-f]|[কখগঘঙচ])\s*[\)\]\.:।]/.test(t)) return ''; // an option line
+const m = t.match(/^\s*(?:(?:chapter|chap|ch|unit|lesson|topic)\s*(?:no\.?\s*)?[-:.#]?\s*(\d{1,2})|(?:অধ্যায়|অধ্যায়|অঃ|পাঠ|ইউনিট)\s*(?:নং\s*)?(\d{1,2}))(?:\s*(?:[:：–—.-]\s*|\s+)(.{1,50}))?\s*$/i);
+if (!m) return '';
+return { ch: String(Number(m[1] || m[2])), name: String(m[3] || '').trim().replace(/^[-:：–—.]+\s*/, '') };
+}
+function qbChapterFromLabel(label) {
+const t = String(label || '').replace(/[০-৯]/g, d => '০১২৩৪৫৬৭৮৯'.indexOf(d));
+const heading = qbHeadingInfo(t);
+if (heading) return heading;
+const m = t.match(/(?:^|[^A-Za-z])(?:chapter|chap|ch|unit|lesson|topic)\s*(?:no\.?\s*)?[-:.#]?\s*(\d{1,2})|(?:অধ্যায়|অধ্যায়|অঃ|পাঠ|ইউনিট)\s*(?:নং\s*)?[-:.#]?\s*(\d{1,2})/i);
+return m ? { ch: String(Number(m[1] || m[2])), name: '' } : null;
+}
+function qbHeadingCh(line) { const heading = qbHeadingInfo(line); return heading ? heading.ch : ''; }
+// split pasted text into {text, ch} segments by chapter-heading lines, so each block's questions get that chapter
+function qbSplitByChapter(text) {
+const lines = String(text || '').replace(/\r/g, '').split('\n');
+const segs = []; let cur = { ch: '', lines: [] };
+lines.forEach(l => { const heading = qbHeadingInfo(l); if (heading) { if (cur.lines.length) segs.push(cur); cur = { ch: heading.ch, chname: heading.name, lines: [] }; } else cur.lines.push(l); });
+if (cur.lines.length) segs.push(cur);
+return segs.map(s => ({ ch: s.ch, chname: s.chname || '', text: s.lines.join('\n') })).filter(s => s.text.trim());
+}
+// parse a whole paste into questions, each tagged with its own chapter (heading → or detected from the question text)
+function qbParseTagged(text) {
+const segs = qbSplitByChapter(text); let qs = [], noAns = 0;
+(segs.length ? segs : [{ ch: '', text: String(text || '') }]).forEach(s => {
+const pr = parseBulk(s.text); noAns += (pr.noAns || []).length;
+pr.qs.filter(x => x.type !== 'written').forEach(q => { const heading = qbHeadingInfo(q.q); q.ch = s.ch || (heading && heading.ch) || ''; q.chname = s.chname || (heading && heading.name) || ''; qs.push(q); });
+});
+return { qs, noAns };
+}
+// read a Word (.docx) or plain-text file → text (no library: unzip the one xml part + strip tags)
+async function docxText(file) {
+const nm = (file.name || '').toLowerCase();
+if (nm.endsWith('.txt') || nm.endsWith('.csv') || file.type === 'text/plain') return await file.text();
+if (!nm.endsWith('.docx')) throw new Error('শুধু Word (.docx) বা টেক্সট (.txt) ফাইল দেওয়া যাবে।');
+const buf = new Uint8Array(await file.arrayBuffer()), dv = new DataView(buf.buffer);
+// find End Of Central Directory
+let eo = -1; for (let i = buf.length - 22; i >= 0 && i > buf.length - 65558; i--) { if (dv.getUint32(i, true) === 0x06054b50) { eo = i; break; } }
+if (eo < 0) throw new Error('Word ফাইলটা পড়া গেল না। প্রশ্নগুলো copy করে paste করুন।');
+let cnt = dv.getUint16(eo + 10, true), off = dv.getUint32(eo + 16, true), found = null;
+for (let i = 0; i < cnt && off + 46 <= buf.length; i++) {
+if (dv.getUint32(off, true) !== 0x02014b50) break;
+const method = dv.getUint16(off + 10, true), csize = dv.getUint32(off + 20, true), nlen = dv.getUint16(off + 28, true), elen = dv.getUint16(off + 30, true), clen = dv.getUint16(off + 32, true), lho = dv.getUint32(off + 42, true);
+const name = new TextDecoder().decode(buf.subarray(off + 46, off + 46 + nlen));
+if (name === 'word/document.xml') { found = { method, csize, lho }; break; }
+off += 46 + nlen + elen + clen;
+}
+if (!found) throw new Error('Word ফাইলে কোনো লেখা পাওয়া গেল না।');
+const lnlen = dv.getUint16(found.lho + 26, true), lelen = dv.getUint16(found.lho + 28, true), ds = found.lho + 30 + lnlen + lelen;
+const comp = buf.subarray(ds, ds + found.csize);
+let xml;
+if (found.method === 0) xml = new TextDecoder().decode(comp);
+else { if (typeof DecompressionStream === 'undefined') throw new Error('এই ফোনে Word ফাইল খোলা যাচ্ছে না। লেখা copy করে paste করুন।');
+const ab = await new Response(new Blob([comp]).stream().pipeThrough(new DecompressionStream('deflate-raw'))).arrayBuffer(); xml = new TextDecoder().decode(new Uint8Array(ab)); }
+// xml → text: paragraphs as lines, tabs kept, tags stripped, entities decoded
+let txt = xml.replace(/<w:tab[^>]*\/?>/g, '\t').replace(/<\/w:p>/g, '\n').replace(/<w:br[^>]*\/?>/g, '\n').replace(/<[^>]+>/g, '');
+const d = document.createElement('textarea'); d.innerHTML = txt; txt = d.value;
+return txt.replace(/\n{3,}/g, '\n\n');
+}
+// a qbAdd result may be a number (old) or {added, skipped} (with dedupe)
+const qbAddedN = r => (r && typeof r === 'object') ? (r.added || 0) : (Number(r) || 0);
+const qbSkipN = r => (r && typeof r === 'object') ? (r.skipped || 0) : 0;
+// add many questions without a limit: split into batches so the server never times out; onP(done,total)
+async function qbAddChunked(qs, m, onP) {
+let added = 0, skipped = 0; const B = 200;
+for (let i = 0; i < qs.length; i += B) { const part = qs.slice(i, i + B); const r = await api('qbAdd', PW, m, part); added += qbAddedN(r); skipped += qbSkipN(r); if (onP) onP(Math.min(i + B, qs.length), qs.length); }
+return { added, skipped };
+}
+
 const blankQ = type => ({ q: '', type: type || 'mcq', marks: type === 'written' ? 5 : 1, opts: type === 'written' ? [] : ['', '', '', ''], correct: type === 'written' ? null : 0, exp: '' });
 
 function paneEditor() {
@@ -2150,10 +2299,18 @@ out.innerHTML = '<p class="notice ok">✓ ফাইল তৈরি হয়ে
 } catch (e) { stop(); b.disabled = false; b.textContent = '⚡ দ্রুত ওয়েবসাইটের ফাইল বানাও'; out.innerHTML = '<p class="notice err">' + esc(e.message) + '</p>'; }
 };
 }
-function paneSettings() {
+async function paneSettings() {
 const pane = document.getElementById('pane');
+pane.innerHTML = '<div class="card" style="max-width:820px"><div class="skel"></div><p class="small mute">সর্বশেষ সেভ করা Settings লোড হচ্ছে…</p></div>';
+let saved;
+try { saved = await api('getSite'); }
+catch (e) { pane.innerHTML = '<p class="notice err">' + esc(e.message) + '</p>'; return; }
+if (pane !== document.getElementById('pane') || T.tab !== 'settings') return;
+SITE = Object.assign(SITE, saved || {});
+applySite();
+store.set('site', saved || SITE);
 const f = (k, label, ph, area, type) => '<div><label for="st_' + k + '">' + label + '</label>' + (area ? '<textarea id="st_' + k + '" rows="4" placeholder="' + esc(ph) + '">' + esc(SITE[k]) + '</textarea>' : '<input type="' + (type || 'text') + '" id="st_' + k + '" placeholder="' + esc(ph) + '" value="' + esc(SITE[k]) + '">') + '</div>';
-pane.innerHTML = '<div class="card" style="max-width:820px"><h2>My profile</h2><p class="mute" style="margin:6px 0 18px">এগুলো ওয়েবসাইটের হোম পেজে দেখাবে। This shows on your website\'s home page.</p>' +
+pane.innerHTML = '<div class="card" style="max-width:820px"><h2>My profile</h2><p class="mute" style="margin:6px 0 18px">এগুলো ওয়েবসাইটের হোম পেজে দেখাবে। Save করলে সার্ভারে সংরক্ষিত হবে—refresh, logout বা browser বন্ধ করলেও থাকবে।</p>' +
 '<div class="ph-edit"><span id="phPrev">' + photoHtml('big') + '</span><div><label style="margin-bottom:8px">আপনার ছবি · Your photo</label><div class="row"><label class="btn sm" style="margin:0">📷 ছবি বাছাই করুন<input type="file" id="phFile" accept="image/*" hidden></label>' + (SITE.photo ? '<button class="btn sm danger" id="phDel">ছবি সরান</button>' : '') + '</div><p class="small mute" style="margin:8px 0 0">ছবি বাছাই করলেই Save হয়ে যাবে। Square photo looks best.</p></div></div>' +
 '<div style="margin-bottom:14px">' + f('brand', '🏷 ওয়েবসাইটের নাম (উপরে বাম কোণে দেখাবে)', 'e.g. Online Exam') + '</div>' +
 '<div style="margin-bottom:14px">' + f('aiName', '🤖 AI সহায়কের নাম (student দের দেখাবে)', 'e.g. StudyPartner') + '</div>' +
@@ -2167,10 +2324,11 @@ setTimeout(wireFastSite, 0);
 const keys = ['brand', 'aiName', 'name', 'role', 'org', 'contact', 'about', 'phone', 'whatsapp', 'email', 'education'];
 document.getElementById('saveSite').onclick = async ev => {
 const s = {}; keys.forEach(k => { s[k] = document.getElementById('st_' + k).value.trim(); });
-ev.target.disabled = true;
-try { const out = await api('saveSite', PW, s); SITE = Object.assign(SITE, out || s); applySite(); store.set('site', SITE); toast('Profile saved ✓'); }
+const btn = ev.currentTarget, oldText = btn.textContent;
+btn.disabled = true; btn.textContent = 'সেভ হচ্ছে…';
+try { const out = await api('saveSite', PW, s); SITE = Object.assign(SITE, out || s); applySite(); store.set('site', SITE); toast('✓ Settings সার্ভারে স্থায়ীভাবে সেভ হয়েছে'); }
 catch (e) { toast(e.message); }
-ev.target.disabled = false;
+finally { btn.disabled = false; btn.textContent = oldText; }
 };
 const keep = () => { keys.forEach(k => { SITE[k] = document.getElementById('st_' + k).value; }); };
 document.getElementById('phFile').onchange = async e => {
@@ -2210,7 +2368,7 @@ return '<tr' + (b ? ' style="opacity:.75"' : '') + '><td data-l="Roll"><b>' + es
 '<form class="linkbox" id="blF" style="margin-top:16px"><input type="text" id="blR" placeholder="যেকোনো রোল Block করুন (e.g. 999)"><button class="btn danger">⛔ Block roll</button></form></div>';
 pane.querySelectorAll('[data-sf]').forEach(b => b.onclick = () => { T.stuF = b.dataset.sf; paneStudents(); });
 const sq = document.getElementById('stuQ'); sq.oninput = () => { T.stuQ = sq.value; clearTimeout(T.sqT); T.sqT = setTimeout(() => { paneStudents(); const n = document.getElementById('stuQ'); n.focus(); n.setSelectionRange(n.value.length, n.value.length); }, 300); };
-document.getElementById('reqP').onchange = async e => { try { await api('setAccess', PW, { requireProfile: e.target.checked }); d.requireProfile = e.target.checked; toast(e.target.checked ? 'এখন শুধু প্রোফাইল-করা student রা পরীক্ষা দিতে পারবে' : 'সবাই পরীক্ষা দিতে পারবে'); } catch (er) { toast(er.message); e.target.checked = !e.target.checked; } };
+document.getElementById('reqP').onchange = async e => { const c = e.target, old = !c.checked; c.disabled = true; try { await api('setAccess', PW, { requireProfile: c.checked }); d.requireProfile = c.checked; toast('✓ Settings স্থায়ীভাবে সেভ হয়েছে'); } catch (er) { toast(er.message); c.checked = old; } finally { c.disabled = false; } };
 const setB = async (roll, on) => { try { d.blocked = await api('setBlocked', PW, roll, on); toast(on ? 'Roll ' + roll + ' blocked' : 'Roll ' + roll + ' unblocked'); paneStudents(); } catch (er) { toast(er.message); } };
 pane.querySelectorAll('[data-bl]').forEach(b => b.onclick = () => {
 const m = modal('<h3>Roll ' + esc(b.dataset.bl) + ' block করবেন?</h3><p class="mute">এই রোল দিয়ে আর পরীক্ষা দেওয়া, প্রোফাইল খোলা বা AI ব্যবহার করা যাবে না। আগের রেজাল্ট মুছবে না। পরে Unblock করা যাবে।</p><div class="row"><button class="btn warm" id="yes">⛔ Block</button><button class="btn ghost" id="no">Cancel</button></div>');
@@ -2222,7 +2380,7 @@ const apSet = async (rolls, yes) => { try { await api('approveStudents', PW, rol
 pane.querySelectorAll('[data-apy]').forEach(b => b.onclick = () => apSet([b.dataset.apy], true));
 pane.querySelectorAll('[data-apn]').forEach(b => b.onclick = () => apSet([b.dataset.apn], false));
 const apA = document.getElementById('apAll'); if (apA) apA.onclick = () => apSet((d.students || []).filter(s => s.status === 'pending').map(s => s.roll), true);
-document.getElementById('apOn').onchange = async e => { try { await api('setAccess', PW, { approval: e.target.checked }); d.flags = Object.assign({}, d.flags, { approval: e.target.checked }); toast(e.target.checked ? '🔐 এখন নতুন student কে Accept করতে হবে' : 'অনুমোদন বন্ধ'); paneStudents(); } catch (er) { toast(er.message); e.target.checked = !e.target.checked; } };
+document.getElementById('apOn').onchange = async e => { const c = e.target, old = !c.checked; c.disabled = true; try { await api('setAccess', PW, { approval: c.checked }); d.flags = Object.assign({}, d.flags, { approval: c.checked }); toast('✓ Settings স্থায়ীভাবে সেভ হয়েছে'); paneStudents(); } catch (er) { toast(er.message); c.checked = old; c.disabled = false; } };
 document.getElementById('msAll').onclick = () => sheetAll();
 document.getElementById('blF').onsubmit = e => { e.preventDefault(); const r = document.getElementById('blR').value.trim(); if (r) setB(r, true); };
 pane.querySelectorAll('[data-ds]').forEach(b => b.onclick = () => {
@@ -2302,7 +2460,7 @@ pane.innerHTML = '<div class="card" style="max-width:820px"><h2>🤖 AI সহ�
 '<details style="margin-top:18px"><summary style="cursor:pointer;font-weight:700">Key কোথা থেকে পাবো? (ফ্রি)</summary><ol style="margin:10px 0 0;padding-left:20px"><li><a href="https://aistudio.google.com/app/apikey" target="_blank" rel="noopener">aistudio.google.com/app/apikey</a> খুলুন, Google account দিয়ে লগইন করুন</li><li><b>Create API key</b> চাপুন</li><li>Key টা Copy করে উপরের বক্সে Paste করে <b>Save key</b> চাপুন, তারপর <b>Test</b></li></ol><p class="small mute">Key কাউকে দেবেন না। প্রতিটি student ৬ ঘণ্টায় ৪০টা, আর পুরো সাইট মিলে ৬০০টা প্রশ্ন করতে পারবে।</p></details></div>';
 const out = document.getElementById('aiOut');
 const msg = (t, bad) => { out.innerHTML = '<p class="notice' + (bad ? ' err' : '') + '" style="margin-top:12px;white-space:pre-wrap">' + esc(t) + '</p>'; };
-document.getElementById('aiOn').onchange = async e => { try { await api('setAccess', PW, { aiOn: e.target.checked }); d.aiOn = e.target.checked; SITE.aiOn = d.aiOn && d.aiKey; toast(e.target.checked ? 'AI চালু' : 'AI বন্ধ'); paneAI(); } catch (er) { toast(er.message); } };
+document.getElementById('aiOn').onchange = async e => { const c = e.target, old = !c.checked; c.disabled = true; try { await api('setAccess', PW, { aiOn: c.checked }); d.aiOn = c.checked; SITE.aiOn = d.aiOn && d.aiKey; toast('✓ Settings স্থায়ীভাবে সেভ হয়েছে'); paneAI(); } catch (er) { toast(er.message); c.checked = old; c.disabled = false; } };
 document.getElementById('aiSave').onclick = async ev => {
 const k = document.getElementById('aiKey').value.trim(); if (!k) return msg('আগে key paste করুন।', true);
 ev.target.disabled = true;
@@ -2499,7 +2657,7 @@ run();
 /* ================= 🗂 QUESTION BANK ================= */
 const QB_BOARDS = ['ঢাকা', 'রাজশাহী', 'কুমিল্লা', 'যশোর', 'চট্টগ্রাম', 'বরিশাল', 'সিলেট', 'দিনাজপুর', 'ময়মনসিংহ', 'মাদ্রাসা', 'সকল বোর্ড', 'ঢাবি (DU)', 'BUET', 'মেডিকেল', 'গুচ্ছ', 'মডেল টেস্ট'];
 const QB_SRC = { teacher: '👨‍🏫 শিক্ষক', pdf: '📚 PDF', ai: '🤖 AI', book: '📖 বই' };
-const qbChLabel = c => c === '0' ? '📚 পুরো বিষয়' : c ? 'অধ্যায় ' + bnNum(c) : 'অন্যান্য';
+const qbChLabel = (c, name) => c === '0' ? '📚 পুরো বিষয়' : c ? 'অধ্যায় ' + bnNum(c) + (name ? ' · ' + esc(name) : '') : 'অন্যান্য';
 async function qbankPage() {
 stopTimer(); await siteReady; paintNav('qbank');
 hero('🗂 প্রশ্ন ব্যাংক', 'সেকশন → বিষয় → অধ্যায় অনুযায়ী সব প্রশ্ন এক জায়গায়। উত্তর বাছাই করলেই সঠিক কিনা আর ব্যাখ্যা দেখবে, চাইলে এগুলো দিয়ে পরীক্ষাও দিতে পারবে।', false);
@@ -2508,7 +2666,7 @@ const me = getMe();
 let counts = store.get('qbc', null);
 const freshC = api('qbCounts').then(c => { store.set('qbc', c); return c; });
 if (!counts) { app.innerHTML = '<div class="lift"><div class="card"><div class="skel"></div><div class="skel"></div></div></div>'; try { counts = await freshC; } catch (e) { app.innerHTML = '<div class="lift notice err">' + esc(e.message) + '</div>'; return; } }
-else freshC.then(c => { if (NAV_ON === 'qbank' && JSON.stringify(c) !== JSON.stringify(counts)) { counts = c; drawTop(); } }).catch(() => {});
+else freshC.then(c => { if (NAV_ON === 'qbank' && JSON.stringify(c) !== JSON.stringify(counts)) { counts = c; drawTop(); if (sub) load(); } }).catch(() => {});
 let sel = store.get('qbsec', null) || classSection(me.cls) || 'ssc', sub = store.get('qbsub', '');
 if (sub && !secSubs(sel).includes(sub)) sub = '';
 let list = [], chf = 'all', board = '', year = '', srcF = '', q = '', marks = new Set(store.get('qbmark', [])), onlyMark = false, shown = 20;
@@ -2522,10 +2680,11 @@ document.getElementById('qsubs').innerHTML = '<span class="subs-h">' + esc(secLa
 const filtered = () => list.filter(x => (chf === 'all' || (x.ch || 'x') === chf) && (!board || x.board === board) && (!year || x.year === year) && (!srcF || x.src === srcF) && (!onlyMark || marks.has(x.id)) && (!q || (x.q + ' ' + x.opts.join(' ')).toLowerCase().includes(q)));
 const drawTools = () => {
 const chs = {}; list.forEach(x => { const k = x.ch || 'x'; chs[k] = (chs[k] || 0) + 1; });
+const chNames = {}; list.forEach(x => { if (x.ch && x.chname && !chNames[x.ch]) chNames[x.ch] = x.chname; });
 const ck = Object.keys(chs).sort((a, b) => (a === 'x') - (b === 'x') || +a - +b);
 const boards = [...new Set(list.map(x => x.board).filter(Boolean))], years = [...new Set(list.map(x => x.year).filter(Boolean))].sort().reverse(), srcs = [...new Set(list.map(x => x.src))];
 document.getElementById('qtools').innerHTML = !sub ? '<div class="sec"><h2>' + esc(secLabel(sel)) + ' প্রশ্ন ব্যাংক · বিষয় বাছাই করো</h2></div><div class="qbsubs">' + secSubs(sel).filter(k => k !== 'other' || cnt(sel, 'other')).map(k => { const r = SUBJECTS.find(x => x[0] === k), n = cnt(sel, k); return '<button class="qbsub sub-' + k + '" data-sub="' + k + '"' + (n ? '' : ' disabled') + '><i>' + r[1] + '</i><b>' + esc(r[2]) + '</b><small>' + (n ? n + ' টি প্রশ্ন' : 'শীঘ্রই আসছে') + '</small></button>'; }).join('') + '</div>' : '<div class="card qbtools">' +
-(ck.length > 1 || (ck.length === 1 && ck[0] !== 'x') ? '<div class="row" style="gap:6px;margin-bottom:10px" id="qch"><span class="subs-h">অধ্যায়:</span><button class="subc' + (chf === 'all' ? ' on' : '') + '" data-ch="all">সব <small>' + list.length + '</small></button>' + ck.map(k => '<button class="subc' + (chf === k ? ' on' : '') + '" data-ch="' + k + '">' + qbChLabel(k === 'x' ? '' : k) + ' <small>' + chs[k] + '</small></button>').join('') + '</div>' : '') +
+(ck.length > 1 || (ck.length === 1 && ck[0] !== 'x') ? '<div class="row" style="gap:6px;margin-bottom:10px" id="qch"><span class="subs-h">অধ্যায়:</span><button class="subc' + (chf === 'all' ? ' on' : '') + '" data-ch="all">সব <small>' + list.length + '</small></button>' + ck.map(k => '<button class="subc' + (chf === k ? ' on' : '') + '" data-ch="' + k + '">' + qbChLabel(k === 'x' ? '' : k, chNames[k]) + ' <small>' + chs[k] + '</small></button>').join('') + '</div>' : '') +
 '<div class="qbf"><input type="search" id="qq" placeholder="🔍 প্রশ্ন খুঁজো…" value="' + esc(q) + '">' +
 (boards.length ? '<select id="qbd"><option value="">সব বোর্ড/বিশ্ববিদ্যালয়</option>' + boards.map(b => '<option' + (b === board ? ' selected' : '') + '>' + esc(b) + '</option>').join('') + '</select>' : '') +
 (years.length ? '<select id="qyr"><option value="">সব সাল</option>' + years.map(y => '<option' + (y === year ? ' selected' : '') + '>' + esc(y) + '</option>').join('') + '</select>' : '') +
@@ -2540,9 +2699,10 @@ if (w('qyr')) w('qyr').onchange = e => { year = e.target.value; shown = 20; draw
 if (w('qsrc')) w('qsrc').onchange = e => { srcF = e.target.value; shown = 20; drawList(); };
 if (w('qmk')) w('qmk').onchange = e => { onlyMark = e.target.checked; shown = 20; drawList(); };
 if (w('qex')) w('qex').onclick = () => { const f = filtered(); if (!f.length) return toast('কোনো প্রশ্ন নেই'); PRAC_FROM = 'qbank';
-practiceSetup({ id: 'qb_' + sel + '_' + sub + '_' + chf, title: '🗂 ' + subLabel(sub) + (chf !== 'all' ? ' · ' + qbChLabel(chf === 'x' ? '' : chf) : '') + (board ? ' · ' + board : '') + (year ? ' ' + year : ''), qcount: f.length, subj: sub, section: sel }, { questions: f.map(x => ({ q: x.q, opts: x.opts, correct: x.correct, exp: x.exp })) }); };
+const chapterName = (f.find(x => x.ch && x.chname) || {}).chname || '';
+practiceSetup({ id: 'qb_' + sel + '_' + sub + '_' + chf, title: '🗂 ' + subLabel(sub) + (chf !== 'all' ? ' · ' + qbChLabel(chf === 'x' ? '' : chf, chapterName) : '') + (board ? ' · ' + board : '') + (year ? ' ' + year : ''), qcount: f.length, subj: sub, section: sel }, { questions: f.map(x => ({ q: x.q, opts: x.opts, correct: x.correct, exp: x.exp })) }); };
 };
-const card = (x, i) => '<div class="card qbq" data-id="' + esc(x.id) + '"><div class="row" style="gap:6px;align-items:center"><b class="qbn">' + bnNum(i + 1) + '.</b>' + (x.ch ? '<span class="tag chtag' + (x.ch === '0' ? ' whole' : '') + '">' + qbChLabel(x.ch) + '</span>' : '') + (x.board || x.year ? '<span class="tag">' + esc([x.board, x.year].filter(Boolean).join(' ')) + '</span>' : '') + '<span class="tag">' + (QB_SRC[x.src] || '') + '</span><button class="qbmk' + (marks.has(x.id) ? ' on' : '') + '" data-mk="' + esc(x.id) + '" title="সেভ">🔖</button></div>' +
+const card = (x, i) => '<div class="card qbq" data-id="' + esc(x.id) + '"><div class="row" style="gap:6px;align-items:center"><b class="qbn">' + bnNum(i + 1) + '.</b>' + (x.ch ? '<span class="tag chtag' + (x.ch === '0' ? ' whole' : '') + '">' + qbChLabel(x.ch, x.chname) + '</span>' : '') + (x.board || x.year ? '<span class="tag">' + esc([x.board, x.year].filter(Boolean).join(' ')) + '</span>' : '') + '<span class="tag">' + (QB_SRC[x.src] || '') + '</span><button class="qbmk' + (marks.has(x.id) ? ' on' : '') + '" data-mk="' + esc(x.id) + '" title="সেভ">🔖</button></div>' +
 '<div class="txt">' + esc(x.q) + '</div><div class="qbo">' + x.opts.map((o, k) => '<button class="qbopt" data-k="' + k + '"><i>' + 'কখগঘঙচ'[k] + '</i>' + esc(o) + '</button>').join('') + '</div>' +
 '<button class="linkbtn small" data-show="1">👁 উত্তর দেখো</button><div class="exp hide"><b>✓ সঠিক উত্তর: ' + 'কখগঘঙচ'[x.correct] + ') ' + esc(x.opts[x.correct] || '') + '</b>' + (x.exp ? '<div>' + esc(x.exp) + '</div>' : '') + (x.from ? '<div class="small mute">উৎস: ' + esc(x.from) + '</div>' : '') + '</div></div>';
 const drawList = () => {
@@ -2551,12 +2711,14 @@ document.getElementById('qlist').innerHTML = !sub ? '' : !f.length ? '<div class
 : f.slice(0, shown).map(card).join('') + (f.length > shown ? '<button class="btn ghost" id="qmore" style="width:100%">⬇ আরো ' + Math.min(20, f.length - shown) + 'টা দেখাও (বাকি ' + (f.length - shown) + ')</button>' : '');
 const m = document.getElementById('qmore'); if (m) m.onclick = () => { shown += 20; drawList(); };
 };
-const load = async () => {
+// questions are saved on the phone (localStorage), per subject, with the count they were saved at.
+// next time: show them straight from the phone, and ask the server ONLY if the teacher's count changed — so practice loads fast with almost no server load.
+const load = async (force) => {
 drawTop(); if (!sub) { list = []; drawTools(); drawList(); return; }
-const key = 'qbl_' + sel + '_' + sub; let c = null; try { c = JSON.parse(ss.get(key) || 'null'); } catch (e) {}
-if (c) { list = c; drawTools(); drawList(); }
+const key = 'qbq_' + sel + '_' + sub, nowN = cnt(sel, sub); let c = null; try { c = store.get(key, null); } catch (e) {}
+if (c && c.qs) { list = c.qs; drawTools(); drawList(); if (!force && c.n === nowN) return; } // ফোনেই আছে, সংখ্যা একই → সার্ভারে যাব না
 else document.getElementById('qlist').innerHTML = '<div class="card"><div class="skel"></div><div class="skel"></div><div class="skel" style="width:60%"></div></div>';
-try { const l = await api('qbList', sel, sub); try { ss.set(key, JSON.stringify(l)); } catch (e) {} if (JSON.stringify(l) !== JSON.stringify(list)) { list = l; drawTools(); drawList(); } }
+try { const l = await api('qbList', sel, sub); try { store.set(key, { n: nowN, qs: l }); } catch (e) {} if (JSON.stringify(l) !== JSON.stringify(list)) { list = l; drawTools(); drawList(); } }
 catch (e) { if (!c) document.getElementById('qlist').innerHTML = '<p class="notice err">' + esc(e.message) + '</p>'; }
 };
 document.getElementById('qsects').onclick = e => { const b = e.target.closest('[data-sec]'); if (b) { sel = b.dataset.sec; sub = ''; chf = 'all'; store.set('qbsec', sel); store.set('qbsub', ''); load(); } };
@@ -2590,7 +2752,8 @@ pane.innerHTML = '<div class="card" style="margin-bottom:18px"><h2>🗂 প্�
 '<div><label for="qbBd">বোর্ড / বিশ্ববিদ্যালয় (ঐচ্ছিক)</label><input type="text" id="qbBd" list="qbBdL" value="' + esc(st.board) + '" placeholder="যেমন: ঢাকা, DU"><datalist id="qbBdL">' + QB_BOARDS.map(b => '<option value="' + esc(b) + '">').join('') + '</datalist></div>' +
 '<div><label for="qbYr">সাল (ঐচ্ছিক)</label><input type="text" id="qbYr" value="' + esc(st.year) + '" placeholder="যেমন: 2024" inputmode="numeric"></div></div>' +
 '<div class="tabs" style="margin:14px 0 10px" id="qbHow">' + [['paste', '✍️ লিখে / paste করে'], ['ai', '🤖 AI দিয়ে'], ['pdf', '📚 PDF থেকে']].map(([k, l]) => '<button class="tab' + (st.how === k ? ' on' : '') + '" data-how="' + k + '">' + l + '</button>').join('') + '</div>' +
-(st.how === 'paste' ? '<textarea id="qbTx" rows="8" placeholder="১. প্রশ্ন?\nক) …\nখ) …\nগ) …\nঘ) …\nউত্তর: খ\nব্যাখ্যা: …"></textarea><p class="small mute" style="margin:6px 0 0">পরীক্ষা বানানোর মতো একই নিয়মে লিখুন বা Excel/Sheet থেকে copy করুন।</p><button class="btn" id="qbGo" style="margin-top:10px">➕ প্রশ্ন ব্যাংকে যোগ করো</button>'
+(st.how === 'paste' ? '<textarea id="qbTx" rows="8" placeholder="১. প্রশ্ন?\nক) …\nখ) …\nগ) …\nঘ) …\nউত্তর: খ\nব্যাখ্যা: …"></textarea><p class="small mute" style="margin:6px 0 0">যত খুশি প্রশ্ন একসাথে দিন — নিজে থেকেই ভাগ হয়ে যোগ হবে। লেখায় <b>"অধ্যায় ৩"</b> / <b>"Chapter 3"</b> থাকলে প্রশ্নগুলো নিজে থেকেই সেই অধ্যায়ে সাজানো হবে।</p>' +
+'<div class="row" style="gap:8px;margin-top:10px;flex-wrap:wrap"><button class="btn" id="qbGo">➕ প্রশ্ন ব্যাংকে যোগ করো</button><label class="btn ghost" for="qbFile" style="cursor:pointer">📄 Word (.docx) / টেক্সট ফাইল দাও</label><input type="file" id="qbFile" accept=".docx,.txt,.csv" multiple hidden></div>'
 : st.how === 'ai' ? '<div class="f2"><div style="grid-column:1/-1"><label for="qbTp">টপিক (খালি রাখলে বিষয় + অধ্যায় থেকে)</label><input type="text" id="qbTp" placeholder="যেমন: মোল ধারণা, লিমিটিং বিক্রিয়ক"></div><div><label for="qbN">কয়টা</label><select id="qbN"><option>10</option><option selected>20</option><option>30</option></select></div><div><label for="qbLv">কঠিন্য</label><select id="qbLv"><option value="">মিশ্র</option><option value="easy">সহজ</option><option value="medium">মাঝারি</option><option value="hard">কঠিন</option></select></div></div>' + (d.aiKey ? '' : '<p class="notice err small">আগে "🤖 AI" ট্যাবে Gemini key দিন।</p>') + '<button class="btn warm" id="qbGo" style="margin-top:10px">🤖 AI দিয়ে বানিয়ে যোগ করো</button>'
 : (pdfs.length ? '<label for="qbPdf">কোন PDF এর প্রশ্ন?</label><select id="qbPdf">' + pdfs.map(p => '<option value="' + esc(p.id) + '">' + esc(p.title) + ' (' + p.qcount + 'টা)</option>').join('') + '</select><p class="small mute" style="margin:6px 0 0">অধ্যায় খালি রাখলে PDF এর নাম থেকে অধ্যায় বুঝে নেবে। বোর্ড/সাল দিলে সেটাও যোগ হবে।</p><button class="btn" id="qbGo" style="margin-top:10px">📚 PDF এর প্রশ্ন যোগ করো</button>' : '<p class="mute">কোনো PDF এ এখনো প্রশ্ন নেই। আগে PDF ট্যাব থেকে প্রশ্ন বানান।</p>')) +
 '<div id="qbMsg"></div></div>' +
@@ -2602,17 +2765,50 @@ const msg = (t, bad) => { g('qbMsg').innerHTML = '<p class="notice' + (bad ? ' e
 g('qbSec').onchange = e => { g('qbSub').innerHTML = subOptions(e.target.value, secSubs(e.target.value)[0]); keepSt(); drawList(); };
 g('qbSub').onchange = () => { keepSt(); drawList(); };
 g('qbHow').onclick = e => { const b = e.target.closest('[data-how]'); if (b) { keepSt(); st.how = b.dataset.how; paneQBank(); } };
+// add a big pasted/loaded text: tag chapters, then add in batches with live progress (no 300 limit; duplicates skipped on the server)
+const addBulkText = async (text, m, pfx) => {
+const pr = qbParseTagged(text);
+if (!pr.qs.length) throw new Error('কোনো প্রশ্ন বোঝা যায়নি। নিয়ম মতো লিখুন।');
+const nCh = new Set(pr.qs.map(q => q.ch).filter(Boolean)).size;
+const r = await qbAddChunked(pr.qs, m, (done, total) => { if (total > 200) msg((pfx || '') + '⏳ যোগ হচ্ছে… ' + done + '/' + total); });
+if (pr.noAns) toast('⚠ ' + pr.noAns + 'টা প্রশ্নে উত্তর পাওয়া যায়নি, প্রথম অপশন ধরা হয়েছে');
+return { n: r.added, skipped: r.skipped, nCh };
+};
+const sumLine = (added, skipped, nCh) => '✓ ' + added + 'টা প্রশ্ন যোগ হয়েছে' + (nCh ? ' (' + nCh + 'টা অধ্যায়ে সাজানো)' : '') + (skipped ? ' · ' + skipped + 'টা আগেই ছিল (বাদ)' : '');
 const go = g('qbGo');
 if (go) go.onclick = async () => {
 keepSt(); const m = meta(); go.disabled = true; const stop = ticker(go, '⏳');
 try {
-let n = 0;
-if (st.how === 'paste') { const pr = parseBulk(g('qbTx').value); if (!pr.qs.length) throw new Error('কোনো প্রশ্ন বোঝা যায়নি। নিয়ম মতো লিখুন।'); n = await api('qbAdd', PW, m, pr.qs.filter(x => x.type !== 'written')); if (pr.noAns.length) toast('⚠ ' + pr.noAns.length + 'টা প্রশ্নে উত্তর পাওয়া যায়নি, প্রথম অপশন ধরা হয়েছে'); g('qbTx').value = ''; }
-else if (st.how === 'ai') n = await api('qbAI', PW, Object.assign(m, { topic: g('qbTp').value.trim(), n: +g('qbN').value, level: g('qbLv').value }));
-else n = await api('qbFromPdf', PW, g('qbPdf').value, { chapter: m.chapter, board: m.board, year: m.year, section: m.section, subj: m.subj });
-msg('✓ ' + n + 'টা প্রশ্ন প্রশ্ন ব্যাংকে যোগ হয়েছে'); store.del('qbc'); drawList();
+if (st.how === 'paste') { const r = await addBulkText(g('qbTx').value, m); msg(sumLine(r.n, r.skipped, r.nCh || (m.chapter && m.chapter !== '0' ? 1 : 0))); g('qbTx').value = ''; }
+else if (st.how === 'ai') {
+const topic = g('qbTp').value.trim(), inferred = !m.chapter ? qbChapterFromLabel(topic) : null;
+if (inferred) m.chapter = inferred.ch;
+const r = await api('qbAI', PW, Object.assign(m, { topic: topic, n: +g('qbN').value, level: g('qbLv').value }));
+msg(sumLine(qbAddedN(r), qbSkipN(r), m.chapter && m.chapter !== '0' ? 1 : 0));
+}
+else { const r = await api('qbFromPdf', PW, g('qbPdf').value, { chapter: m.chapter, board: m.board, year: m.year, section: m.section, subj: m.subj }); msg(sumLine(qbAddedN(r), qbSkipN(r), 0)); }
+store.del('qbc'); drawList();
 } catch (er) { msg(er.message, true); }
 stop(); go.disabled = false;
+};
+// upload one or many Word/.docx (or text) files at once; duplicates across files are skipped automatically
+const qbFile = g('qbFile');
+if (qbFile) qbFile.onchange = async e => {
+const files = [...e.target.files]; if (!files.length) return; keepSt(); const m = meta();
+let totAdd = 0, totSkip = 0, totCh = 0, fail = [];
+for (let i = 0; i < files.length; i++) { const f = files[i];
+msg('⏳ (' + (i + 1) + '/' + files.length + ') "' + f.name + '" পড়ছি…');
+try {
+const text = await docxText(f), fm = Object.assign({}, m);
+const fromName = !fm.chapter ? qbChapterFromLabel(f.name.replace(/\.[^.]+$/, '').replace(/_/g, ' ')) : null;
+if (fromName) fm.chapter = fromName.ch;
+const r = await addBulkText(text, fm, '(' + (i + 1) + '/' + files.length + ') ');
+totAdd += r.n; totSkip += r.skipped; totCh = Math.max(totCh, r.nCh || (fm.chapter && fm.chapter !== '0' ? 1 : 0)); store.del('qbc');
+}
+catch (er) { fail.push(f.name + ' — ' + er.message); } }
+msg('✓ ' + (files.length > 1 ? files.length + 'টা ফাইল থেকে ' : '') + totAdd + 'টা প্রশ্ন যোগ হয়েছে' + (totCh > 1 ? ' (' + totCh + 'টা অধ্যায়ে সাজানো)' : '') + (totSkip ? ' · ' + totSkip + 'টা আগেই ছিল (বাদ)' : '') + (fail.length ? ' · ⚠ ' + fail.length + 'টা ফাইল পড়া যায়নি' : ''), fail.length && !totAdd);
+if (fail.length) toast('⚠ ' + fail.join(' | '));
+drawList(); qbFile.value = '';
 };
 const drawList = async () => {
 const box = g('qbList'); if (!box) return; box.innerHTML = '<div class="skel"></div>';
@@ -2693,7 +2889,7 @@ const d = T.data, pane = document.getElementById('pane'), pdfs = d.pdfs || [];
 const secOpts = cur => SECTIONS.map(([k, ic, l]) => '<option value="' + k + '"' + (cur === k ? ' selected' : '') + '>' + ic + ' ' + l + '</option>').join('');
 pane.innerHTML = '<div class="card" style="margin-bottom:18px"><h2>📤 PDF দিন → Student রা পরীক্ষা দেবে</h2><p class="mute small" style="margin:6px 0 14px">PDF আপনার Google Drive এর "Online Exam PDFs" ফোল্ডারে থাকবে। Student রা পড়তে পারবে, আর AI দিয়ে PDF থেকে প্র্যাকটিস প্রশ্ন বানাতে পারবেন।</p>' +
 '<div class="f2"><div><label for="pT">PDF এর নাম</label><input type="text" id="pT" placeholder="e.g. Chapter 3 - Mole concept note"></div><div><label for="pSec">Section</label><select id="pSec">' + secOpts(T.pSec || 'ssc') + '</select></div><div><label for="pSub">বিষয় · Subject</label><select id="pSub">' + subOptions(T.pSec || 'ssc', T.pSub || secSubs(T.pSec || 'ssc')[0]) + '</select></div>' + '<div><label for="pCh">অধ্যায়</label><select id="pCh"><option value="">নাম থেকে বুঝে নাও</option><option value="0">📚 পুরো বিষয়</option>' + Array.from({ length: 30 }, (_, i) => '<option value="' + (i + 1) + '">অধ্যায় ' + bnNum(i + 1) + '</option>').join('') + '</select></div>' + '</div>' +
-'<div class="row" style="margin-top:14px"><label class="btn" style="margin:0">⬆ PDF আপলোড (১৫ MB পর্যন্ত)<input type="file" id="pFile" accept="application/pdf,.pdf" hidden></label><span class="mute small">অথবা</span><input type="text" id="pLink" placeholder="Google Drive লিংক paste করুন" style="flex:1;min-width:200px"><button class="btn ghost" id="pAddL">লিংক যোগ করুন</button></div>' +
+'<div class="row" style="margin-top:14px"><label class="btn" style="margin:0">⬆ PDF / Word আপলোড (১৫ MB পর্যন্ত)<input type="file" id="pFile" accept="application/pdf,.pdf,.doc,.docx,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document,.txt,text/plain" hidden></label><span class="mute small">অথবা</span><input type="text" id="pLink" placeholder="Google Drive লিংক paste করুন" style="flex:1;min-width:200px"><button class="btn ghost" id="pAddL">লিংক যোগ করুন</button></div>' +
 '<div class="autox"><label class="switch" style="margin:0"><input type="checkbox" id="pAx"' + (store.get('pAx', true) ? ' checked' : '') + '> 📝 প্রশ্ন তৈরি হলেই নিজে থেকে Student দের জন্য পরীক্ষা চালু করো</label><div class="row" style="gap:6px;align-items:center"><span class="small">সময়</span><input type="number" id="pAm" min="0" value="' + store.get('pAm', 20) + '" style="width:80px;margin:0"><span class="small">মিনিট</span></div></div>' +
 '<p class="small mute" style="margin:8px 0 0">PDF দিলে AI ২০টা প্রশ্ন বানাবে। Student রা সেটা দিয়ে <b>📝 চলমান পরীক্ষা</b> (টিক দিলে), <b>🎯 Practice</b>, <b>📚 PDF</b> আর <b>🗂 প্রশ্ন ব্যাংক</b> এ পরীক্ষা দিতে পারবে।</p><div id="pMsg"></div></div>' +
 '<div class="card"><div class="row" style="justify-content:space-between;align-items:center;margin-bottom:12px"><h2>আমার PDF গুলো (' + pdfs.length + ')</h2>' + (d.aiKey && pdfs.some(p => !p.qcount) ? '<button class="btn sm warm" id="pBulk">🤖 প্রশ্ন নেই এমন ' + pdfs.filter(p => !p.qcount).length + 'টা PDF এর প্রশ্ন বানাও</button>' : '') + '</div>' + (pdfs.length ? '<div class="scroll"><table class="stack"><thead><tr><th>PDF</th><th>Section / Subject</th><th class="n">প্রশ্ন</th><th></th></tr></thead><tbody>' +
@@ -2715,8 +2911,8 @@ document.getElementById('pSec').onchange = e => { T.pSec = e.target.value; const
 document.getElementById('pSub').onchange = e => { T.pSub = e.target.value; };
 document.getElementById('pFile').onchange = e => {
 const f = e.target.files[0]; e.target.value = ''; if (!f) return;
-if (f.size > 15 * 1024 * 1024) return msg('PDF টি ১৫ MB এর বেশি। Google Drive এ রেখে লিংক দিন।', true);
-const mt = meta(); if (!mt.title) mt.title = f.name.replace(/\.pdf$/i, '');
+if (f.size > 15 * 1024 * 1024) return msg('ফাইলটি ১৫ MB এর বেশি। Google Drive এ রেখে লিংক দিন।', true);
+const mt = meta(); if (!mt.title) mt.title = f.name.replace(/\.(pdf|docx?|txt)$/i, '');
 msg('⏳ আপলোড হচ্ছে… (' + fmtSize(f.size) + ')');
 const rd = new FileReader();
 rd.onload = async () => { try { const nid = await api('uploadPdf', PW, Object.assign(mt, { name: f.name, data: String(rd.result).split(',')[1] })); toast('PDF যোগ হয়েছে ✓'); await loadDash(true); autoGen(nid, mt); } catch (er) { msg(er.message, true); } };
@@ -2842,10 +3038,13 @@ row('autoGuard', f.autoGuard, '📧 পরীক্ষা শেষ হলেই
 '<div class="card" style="max-width:820px"><h3>আরো যা যা আপনি নিয়ন্ত্রণ করেন</h3><ul style="margin:8px 0 0;padding-left:20px;line-height:1.9"><li>📋 My exams: পরীক্ষা Open/Close, Edit, Duplicate, Delete, নোটিশ</li><li>📊 Results: মার্ক দেওয়া, Retake, 💬 মেসেজ, রেজাল্ট Copy</li><li>📚 PDF: PDF যোগ/মুছা, AI প্রশ্ন, প্রশ্ন মুছা, Exam বানানো</li><li>👥 Students: Block/Unblock, PIN reset</li><li>👤 My profile: নাম, ছবি, ফোন, ইমেইল, পড়াশোনা</li></ul></div>';
 document.querySelectorAll('[data-fl]').forEach(c => c.onchange = async () => {
 const k = c.dataset.fl, o = {};
-if (k.startsWith('sec:')) { const set = new Set(f.sections); c.checked ? set.add(k.slice(4)) : set.delete(k.slice(4)); f.sections = SECTIONS.map(x => x[0]).filter(x => set.has(x)); o.sections = f.sections; }
+let nextSections;
+if (k.startsWith('sec:')) { const set = new Set(f.sections); c.checked ? set.add(k.slice(4)) : set.delete(k.slice(4)); nextSections = SECTIONS.map(x => x[0]).filter(x => set.has(x)); o.sections = nextSections; }
 else o[k] = c.checked;
-try { await api('setAccess', PW, o); if (k === 'aiOn') d.aiOn = c.checked; else if (k === 'requireProfile') d.requireProfile = c.checked; else if (!k.startsWith('sec:')) f[k] = c.checked; d.flags = f; SITE.flags = f; SITE.aiOn = d.aiOn && d.aiKey; toast((c.checked ? 'চালু ✓' : 'বন্ধ')); }
-catch (er) { c.checked = !c.checked; toast(er.message); }
+const old = !c.checked; c.disabled = true;
+try { await api('setAccess', PW, o); if (nextSections) f.sections = nextSections; if (k === 'aiOn') d.aiOn = c.checked; else if (k === 'requireProfile') d.requireProfile = c.checked; else if (!k.startsWith('sec:')) f[k] = c.checked; d.flags = f; SITE.flags = f; SITE.aiOn = d.aiOn && d.aiKey; toast('✓ Settings স্থায়ীভাবে সেভ হয়েছে'); }
+catch (er) { c.checked = old; toast(er.message); }
+finally { c.disabled = false; }
 });
 }
 
@@ -2918,7 +3117,7 @@ return '<div class="quote" id="qBox" data-i="' + qi + '"><span class="qtxt">' + 
 (t.length ? '<div class="tools">' + t.map(([k, ic, l, sub]) => '<button class="tool tool-' + k + '" data-tool="' + k + '"><i>' + ic + '</i><b>' + l + '</b><small>' + sub + '</small></button>').join('') + '</div>' : '');
 }
 function wireTools(root) {
-root.querySelectorAll('[data-tool]').forEach(b => b.onclick = () => { const k = b.dataset.tool; if (k === 'install') { installApp(); return; } if (k === 'exams' || k === 'results') { const s = document.getElementById(k === 'exams' ? 'examsSec' : 'resSec'); if (s) s.scrollIntoView({ behavior: 'smooth', block: 'start' }); else navGo('home'); return; } navGo(k); });
+root.querySelectorAll('[data-tool]').forEach(b => b.onclick = () => { const k = b.dataset.tool; if (k === 'install') { installApp(); return; } if (k === 'exams') { examsPage(); return; } if (k === 'results') { const s = document.getElementById('resSec'); if (s) s.scrollIntoView({ behavior: 'smooth', block: 'start' }); else navGo('home'); return; } navGo(k); });
 const q = root.querySelector('#qBox'); if (!q) return;
 const show = d => { const i = (+q.dataset.i || 0) + d; q.dataset.i = i; const t = q.querySelector('.qtxt'); t.classList.add('qfade'); setTimeout(() => { t.innerHTML = uktiHtml(i); t.classList.remove('qfade'); }, 250); };
 q.querySelector('.qnx').onclick = () => show(1);
@@ -3254,7 +3453,7 @@ admission: ['আগে HSC এর মূল বই ভালো করে শে
 bcs: ['সিলেবাস প্রিন্ট করে প্রতিটা টপিক শেষ হলে টিক দাও।', 'বাংলা ও ইংরেজি সাহিত্য: লেখক-বই-সাল টেবিল বানিয়ে মুখস্থ করো।', 'গণিত ও মানসিক দক্ষতা: প্রতিদিন ২০-৩০টা সমস্যা।', 'সাম্প্রতিক বিষয়: প্রতিদিন পত্রিকা/মাসিক কারেন্ট অ্যাফেয়ার্স।', 'বিগত BCS প্রশ্ন বিশ্লেষণ সবচেয়ে জরুরি।', 'সপ্তাহে ২টা পূর্ণ মডেল টেস্ট (২০০ নম্বর, ২ ঘণ্টা)।']
 };
 const GENERAL_TIPS = ['🍅 ২৫ মিনিট পড়া + ৫ মিনিট বিরতি (Pomodoro) মনোযোগ বাড়ায়।', '📵 পড়ার সময় ফোন অন্য রুমে রাখো।', '🔁 আজকের পড়া রাতে ৫ মিনিট, ৩ দিন পর আবার ১০ মিনিট রিভিশন দাও।', '✍️ পড়ে নিজে নিজে লিখে দেখো, শুধু চোখ বুলালে মনে থাকে না।', '😴 রাতে ৭-৮ ঘণ্টা ঘুম, সকালে কঠিন বিষয়।', '💧 পানি খাও, হাঁটো। শরীর ভালো থাকলে মাথাও ভালো চলে।'];
-let studyTab = 'routine', pomo = null;
+let studyTab = 'routine', pomo = null, swatch = null;
 /* ---------- পড়ার সময় সার্ভারে সেভ (study-time logging) ---------- */
 let STUDY = { acc: 0, min: null };
 async function studyBeatSend(force) {
@@ -3270,6 +3469,34 @@ function studyTick() { STUDY.acc++; if (STUDY.acc >= 180) studyBeatSend(); }
 if (!window.__STUDY_WIRED) { window.__STUDY_WIRED = 1; document.addEventListener('visibilitychange', () => { if (document.hidden) studyBeatSend(true); }); window.addEventListener('pagehide', () => studyBeatSend(true)); }
 function stimeToday() { const s = store.get('stime', null); return s && s.day === todayKey() ? s : null; }
 const fmtMin = m => { m = Math.max(0, Math.round(m || 0)); return m >= 60 ? Math.floor(m / 60) + 'h ' + (m % 60) + 'min' : m + 'min'; };
+/* ---------- 📖 পড়া শুরু/শেষ: open-ended study stopwatch (counts up, keeps running while you read any page) ---------- */
+const swFmt = s => { const h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60), se = s % 60; return (h ? h + ':' + String(m).padStart(2, '0') : m) + ':' + String(se).padStart(2, '0'); };
+function swFloatHtml() {
+  let el = document.getElementById('swFloat');
+  if (!swatch || !swatch.run) { if (el) el.remove(); return; }
+  if (!el) { el = document.createElement('div'); el.id = 'swFloat'; el.className = 'sw-float'; document.body.appendChild(el); el.onclick = swStop; }
+  el.innerHTML = '<span class="sw-dot"></span>📖 পড়ছো · <b>' + swFmt(swatch.sec) + '</b> &nbsp;⏹ থামাও';
+}
+function swReflect() { const g = document.getElementById('swGo'), run = !!(swatch && swatch.run); if (g) { g.textContent = run ? '⏹ পড়া শেষ' : '📖 পড়া শুরু'; g.classList.toggle('warm', run); } const c = document.getElementById('swClock'); if (c) c.textContent = swFmt(swatch ? swatch.sec : 0); swFloatHtml(); }
+function swStart() {
+  const me = getMe(); if (!me.roll || !me.token) { toast('আগে প্রোফাইল বানিয়ে লগইন করো'); studentProfile(); return; }
+  if (!swatch) swatch = { sec: 0, run: false, iv: null };
+  if (swatch.run) return;
+  swatch.run = true;
+  swatch.iv = setInterval(() => { swatch.sec++; studyTick(); const c = document.getElementById('swClock'); if (c) c.textContent = swFmt(swatch.sec); swFloatHtml(); }, 1000);
+  studyBeatSend(true); // let friends see you're studying soon
+  toast('পড়া শুরু ⏱ — বই/নোট খুলে পড়ো, শেষে ⏹ চাপো');
+  swReflect();
+}
+function swStop() {
+  if (!swatch || !swatch.run) return;
+  clearInterval(swatch.iv); swatch.run = false;
+  const secs = swatch.sec; swatch.sec = 0;
+  studyBeatSend(true); markStudied();
+  swReflect();
+  toast('পড়া শেষ ✓ ' + Math.max(1, Math.round(secs / 60)) + ' মিনিট যোগ হলো 🎉');
+  setTimeout(() => { const t = document.getElementById('swTot'); const stt = stimeToday(); if (t && stt) t.innerHTML = 'আজ পড়েছো: <b>' + fmtMin(stt.today) + '</b> · মোট <b>' + fmtMin(stt.total) + '</b>'; }, 900);
+}
 async function studyPage() {
 stopTimer(); await siteReady; paintNav('study');
 hero('📅 রুটিন ও পড়ার গাইড', 'নিজের রুটিন বানাও, ফোকাস টাইমার চালাও, প্রতিদিন একটু একটু করে এগিয়ে যাও।', false);
@@ -3391,8 +3618,15 @@ async function matesPane(P) {
 }
 function timerPane(P) {
 const mins = store.get('pomoLen', 25), cnt = store.get('pomo_' + todayKey(), 0);
-P.innerHTML = '<div class="card pomo"><div class="row" style="justify-content:center;gap:8px">' + [25, 45, 60].map(m => '<button class="subc' + (m === mins ? ' on' : '') + '" data-pl="' + m + '">' + m + ' মিনিট</button>').join('') + '</div><div class="clock" id="pClock">' + mins + ':00</div><div class="small mute" id="pState">পড়ার সময়। ফোন দূরে রাখো 📵</div>' +
+const stt = stimeToday();
+P.innerHTML = '<div class="card pomo sw-card"><div class="small mute" style="text-align:center;line-height:1.7">📖 এখনই পড়তে বসেছো? <b>পড়া শুরু</b>তে চাপো — বই/নোট খুলে পড়ো, শেষে <b>⏹ পড়া শেষ</b>। তোমার পড়ার সময় গোনা হবে আর বন্ধুরা দেখবে তুমি পড়ছো।</div>' +
+'<div class="clock" id="swClock">0:00</div>' +
+'<div class="row" style="justify-content:center;margin-top:8px"><button class="btn big" id="swGo">📖 পড়া শুরু</button></div>' +
+'<p class="small mute" id="swTot" style="text-align:center;margin:14px 0 0">' + (stt ? 'আজ পড়েছো: <b>' + fmtMin(stt.today) + '</b> · মোট <b>' + fmtMin(stt.total) + '</b>' : 'পড়া শুরু করলে এখানে আজকের সময় দেখাবে।') + '</p></div>' +
+'<div class="card pomo" style="margin-top:14px"><div class="small mute" style="text-align:center">🍅 অথবা Pomodoro — নির্দিষ্ট সময় ধরে পড়ো</div><div class="row" style="justify-content:center;gap:8px;margin-top:10px">' + [25, 45, 60].map(m => '<button class="subc' + (m === mins ? ' on' : '') + '" data-pl="' + m + '">' + m + ' মিনিট</button>').join('') + '</div><div class="clock" id="pClock">' + mins + ':00</div><div class="small mute" id="pState">পড়ার সময়। ফোন দূরে রাখো 📵</div>' +
 '<div class="row" style="justify-content:center;margin-top:14px"><button class="btn" id="pGo">▶ শুরু</button><button class="btn ghost" id="pReset">↺ রিসেট</button></div><p style="margin:16px 0 0">আজ শেষ করেছো: <b id="pCnt">' + cnt + '</b> টা সেশন 🍅</p></div>';
+const swGo = document.getElementById('swGo'); if (swGo) swGo.onclick = () => (swatch && swatch.run) ? swStop() : swStart();
+swReflect();
 const clock = document.getElementById('pClock'), stEl = document.getElementById('pState'), go = document.getElementById('pGo');
 if (pomo && pomo.iv) clearInterval(pomo.iv);
 pomo = { left: mins * 60, run: false, rest: false, iv: null };
@@ -4247,6 +4481,8 @@ P.onclick = e => { const b = e.target.closest('[data-gbt]'); if (b) { GB.listY =
 }
 // split an MCQ option line like "a) a subject b) an adverb c) an object d) a pronoun Ans:d" → clean options + answer
 // skip scanned page-footer noise like "MASTER | 174" or "174 | Master English"
+// a line that is a "remember this" tip → highlighter note card
+function gbNote(s) { return /মনে রাখ|মনে রেখো|মনে রাখার|কৌশল|লক্ষ(্য)? রাখ|Note\s*[:\-]|Remember/i.test(String(s || '')); }
 function gbNoise(s) {
   const t = String(s || '').trim();
   if (!t) return true;
@@ -4286,7 +4522,7 @@ function gbParseOpts(lines) {
 function gbBlock(b, i, bn, qs) {
 const say = s => s.length < 400 ? ' <button class="say" data-say="' + esc(s.replace(/\[[^\]]*\]/g, '')) + '" aria-label="Listen">🔊</button>' : '';
 const bnHtml = bn[i] != null ? '<div class="gb-bn">' + esc(bn[i]).replace(/\n/g, '<br>') + '</div>' : (bn._wait && (Array.isArray(b) ? b[1] : b.e)) ? '<div class="gb-bn wait">…</div>' : '';
-if (Array.isArray(b)) return '<div class="gb-x' + (b[1] ? ' en' : '') + '">' + esc(b[0]) + (b[1] ? say(b[0]) : '') + bnHtml + '</div>';
+if (Array.isArray(b)) return '<div class="gb-x' + (b[1] ? ' en' : (gbNote(b[0]) ? ' note' : '')) + '">' + esc(b[0]) + (b[1] ? say(b[0]) : '') + bnHtml + '</div>';
 const q = b.k != null && qs ? qs[b.k] : null, L = 'abcde';
 // build clean one-per-line options with the correct one highlighted (reading mode)
 const gbClean = s => String(s == null ? '' : s).replace(/[~*_]{1,}/g, ' ').replace(/\s+/g, ' ').replace(/^[\s,;]+|[\s,;]+$/g, '').trim();
@@ -4347,12 +4583,12 @@ const clHtml = cl => cl.L.map(([s, k, bn]) => {
   if (gbNoise(s)) return ''; // hide scanned page-footer noise (e.g. "MASTER | 174")
   if (k === 'o') { const oh = clOpt(s); if (oh) return oh; } // options: one per line, answer highlighted, skip redundant bn
   if (k !== 'o') { const wl = gbWordList(s); if (wl) return wl + (bn ? '<div class="gb-bn">' + esc(bn).replace(/\n/g, '<br>') + '</div>' : ''); } // word/meaning lists → neat rows
-  return '<div class="gb-x gk-' + esc(k) + '">' + esc(s) + (bn ? ' <button class="say" data-say="' + esc(s.replace(/\[[^\]]*\]/g, '').slice(0, 400)) + '" aria-label="Listen">🔊</button><div class="gb-bn">' + esc(bn).replace(/\n/g, '<br>') + '</div>' : '') + '</div>';
+  return '<div class="gb-x gk-' + esc(k) + (gbNote(s) ? ' note' : '') + '">' + esc(s) + (bn ? ' <button class="say" data-say="' + esc(s.replace(/\[[^\]]*\]/g, '').slice(0, 400)) + '" aria-label="Listen">🔊</button><div class="gb-bn">' + esc(bn).replace(/\n/g, '<br>') + '</div>' : '') + '</div>';
 }).join('');
 const paint = () => {
 const ocr = pg.b.map((b, i) => gbBlock(b, i, pg.bn || { _wait: pg.bnWait }, qsRaw)).join('');
 const hasQ = pg.cl ? pg.cl.m.length : pg.b.some(b => !Array.isArray(b) && b.k != null);
-body.innerHTML = '<div class="small mute gb-pno">📖 বইয়ের পৃষ্ঠা ' + pg.p + (pg.cl ? ' · ✨ আসল পৃষ্ঠা দেখে পরিষ্কার করা' : '') + '</div>' +
+body.innerHTML = '<div class="small mute gb-pno">📖 বইয়ের পৃষ্ঠা ' + pg.p + (pg.cl ? ' · ✨ আসল পৃষ্ঠা দেখে পরিষ্কার করা' : '') + '</div><div class="gb-vtag">🎨 নতুন রঙ v4</div>' +
 (pg.clWait ? '<p class="notice">🤖 AI আসল স্ক্যান পৃষ্ঠা দেখে লেখাগুলো পরিষ্কার করছে আর বাংলা অর্থ লিখছে… (৩০-৬০ সেকেন্ড)। ততক্ষণ স্ক্যানের লেখা দেখো।</p>' : '') +
 (pg.clErr ? '<p class="notice">' + esc(pg.clErr) + '</p>' : '') +
 (pg.cl ? clHtml(pg.cl) + '<details style="margin-top:12px"><summary class="small mute">স্ক্যান থেকে পাওয়া পুরোনো লেখা দেখাও</summary>' + ocr + '</details>' : ocr) +
@@ -4762,6 +4998,7 @@ showNav(m === 'student'); siteReady.then(() => paintNav());
 const b = document.querySelector('.bar'); if (b) b.remove();
 closeModal();
 if (m === 'teacher') teacherHome(); else studentHome();
+if (m === 'student') { const me = getMe(); if (me && me.roll && me.token) _api('checkStudent', me.roll, me.token).then(c => { if (c && (c.blocked || c.status === 'blocked')) { BLOCKED = true; blockPage(); } }).catch(e => { if (e && /blocked by your teacher|block করে রেখেছেন|teacher has blocked/i.test(e.message || '')) { BLOCKED = true; blockPage(); } }); }
 }
 modeSwitch.onclick = e => { const b = e.target.closest('[data-mode]'); if (b) { if (!LIVE && !REMOTE) location.hash = b.dataset.mode; go(b.dataset.mode); } };
 document.getElementById('home').onclick = e => { e.preventDefault(); go(mode); };
